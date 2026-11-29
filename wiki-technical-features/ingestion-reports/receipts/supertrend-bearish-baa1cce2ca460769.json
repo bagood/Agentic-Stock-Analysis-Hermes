@@ -1,0 +1,20 @@
+{
+  "source_id": "supertrend-bearish-baa1cce2ca460769",
+  "page": "wiki/sources/supertrend-bearish-baa1cce2ca460769.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 33,
+    "ranges": [
+      [
+        1,
+        33
+      ]
+    ]
+  },
+  "entities": [
+    "entities/supertrend-bearish.md"
+  ],
+  "concepts": [
+    "concepts/supertrend.md"
+  ]
+}

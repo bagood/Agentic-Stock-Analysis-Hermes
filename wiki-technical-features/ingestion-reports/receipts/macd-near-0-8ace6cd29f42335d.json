@@ -1,0 +1,20 @@
+{
+  "source_id": "macd-near-0-8ace6cd29f42335d",
+  "page": "wiki/sources/macd-near-0-8ace6cd29f42335d.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 36,
+    "ranges": [
+      [
+        1,
+        36
+      ]
+    ]
+  },
+  "entities": [
+    "entities/macd-near-0.md"
+  ],
+  "concepts": [
+    "concepts/macd.md"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "source_id": "aroon-up-trend-88b10dcb5870cc43",
+  "page": "wiki/sources/aroon-up-trend-88b10dcb5870cc43.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/aroon-up-trend.md"
+  ],
+  "concepts": [
+    "concepts/aroon.md"
+  ]
+}

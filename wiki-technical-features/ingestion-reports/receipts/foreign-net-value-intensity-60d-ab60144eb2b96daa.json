@@ -1,0 +1,20 @@
+{
+  "source_id": "foreign-net-value-intensity-60d-ab60144eb2b96daa",
+  "page": "wiki/sources/foreign-net-value-intensity-60d-ab60144eb2b96daa.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 36,
+    "ranges": [
+      [
+        1,
+        36
+      ]
+    ]
+  },
+  "entities": [
+    "entities/foreign-net-value-intensity-60d.md"
+  ],
+  "concepts": [
+    "concepts/foreign-flow.md"
+  ]
+}

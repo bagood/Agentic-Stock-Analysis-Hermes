@@ -1,0 +1,20 @@
+{
+  "source_id": "foreign-accumulation-day-share-60d-cb5d5e54cdc6a3e1",
+  "page": "wiki/sources/foreign-accumulation-day-share-60d-cb5d5e54cdc6a3e1.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/foreign-accumulation-day-share-60d.md"
+  ],
+  "concepts": [
+    "concepts/foreign-flow.md"
+  ]
+}

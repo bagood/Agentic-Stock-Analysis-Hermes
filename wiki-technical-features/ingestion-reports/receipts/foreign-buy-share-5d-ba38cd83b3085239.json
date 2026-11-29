@@ -1,0 +1,20 @@
+{
+  "source_id": "foreign-buy-share-5d-ba38cd83b3085239",
+  "page": "wiki/sources/foreign-buy-share-5d-ba38cd83b3085239.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/foreign-buy-share-5d.md"
+  ],
+  "concepts": [
+    "concepts/foreign-flow.md"
+  ]
+}

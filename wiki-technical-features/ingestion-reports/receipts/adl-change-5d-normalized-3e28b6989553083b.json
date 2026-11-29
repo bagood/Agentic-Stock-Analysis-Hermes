@@ -1,0 +1,20 @@
+{
+  "source_id": "adl-change-5d-normalized-3e28b6989553083b",
+  "page": "wiki/sources/adl-change-5d-normalized-3e28b6989553083b.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 33,
+    "ranges": [
+      [
+        1,
+        33
+      ]
+    ]
+  },
+  "entities": [
+    "entities/adl-change-5d-normalized.md"
+  ],
+  "concepts": [
+    "concepts/accumulation-distribution-line.md"
+  ]
+}

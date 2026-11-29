@@ -1,0 +1,20 @@
+{
+  "source_id": "bollinger-overbought-8d21520564770d73",
+  "page": "wiki/sources/bollinger-overbought-8d21520564770d73.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 36,
+    "ranges": [
+      [
+        1,
+        36
+      ]
+    ]
+  },
+  "entities": [
+    "entities/bollinger-overbought.md"
+  ],
+  "concepts": [
+    "concepts/bollinger-bands.md"
+  ]
+}

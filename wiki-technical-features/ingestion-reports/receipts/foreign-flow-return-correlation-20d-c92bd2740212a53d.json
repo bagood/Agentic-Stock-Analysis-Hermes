@@ -1,0 +1,20 @@
+{
+  "source_id": "foreign-flow-return-correlation-20d-c92bd2740212a53d",
+  "page": "wiki/sources/foreign-flow-return-correlation-20d-c92bd2740212a53d.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/foreign-flow-return-correlation-20d.md"
+  ],
+  "concepts": [
+    "concepts/foreign-flow.md"
+  ]
+}

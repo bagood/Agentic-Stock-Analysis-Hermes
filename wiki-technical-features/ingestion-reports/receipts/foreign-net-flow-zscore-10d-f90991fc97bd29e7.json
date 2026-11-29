@@ -1,0 +1,20 @@
+{
+  "source_id": "foreign-net-flow-zscore-10d-f90991fc97bd29e7",
+  "page": "wiki/sources/foreign-net-flow-zscore-10d-f90991fc97bd29e7.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/foreign-net-flow-zscore-10d.md"
+  ],
+  "concepts": [
+    "concepts/foreign-flow.md"
+  ]
+}

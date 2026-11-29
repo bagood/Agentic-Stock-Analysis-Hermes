@@ -1,0 +1,20 @@
+{
+  "source_id": "keltner-width-a428a53794cb52b8",
+  "page": "wiki/sources/keltner-width-a428a53794cb52b8.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/keltner-width.md"
+  ],
+  "concepts": [
+    "concepts/keltner-channel.md"
+  ]
+}

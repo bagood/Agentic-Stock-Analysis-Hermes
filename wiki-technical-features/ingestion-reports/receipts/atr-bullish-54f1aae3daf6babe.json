@@ -1,0 +1,20 @@
+{
+  "source_id": "atr-bullish-54f1aae3daf6babe",
+  "page": "wiki/sources/atr-bullish-54f1aae3daf6babe.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 33,
+    "ranges": [
+      [
+        1,
+        33
+      ]
+    ]
+  },
+  "entities": [
+    "entities/atr-bullish.md"
+  ],
+  "concepts": [
+    "concepts/atr-trailing-stop.md"
+  ]
+}

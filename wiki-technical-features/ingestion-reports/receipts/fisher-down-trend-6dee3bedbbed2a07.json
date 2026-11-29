@@ -1,0 +1,20 @@
+{
+  "source_id": "fisher-down-trend-6dee3bedbbed2a07",
+  "page": "wiki/sources/fisher-down-trend-6dee3bedbbed2a07.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/fisher-down-trend.md"
+  ],
+  "concepts": [
+    "concepts/fisher-transform.md"
+  ]
+}

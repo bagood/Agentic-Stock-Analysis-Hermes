@@ -1,0 +1,20 @@
+{
+  "source_id": "width-bollinger-decreasing-8fc63c176c5d98f9",
+  "page": "wiki/sources/width-bollinger-decreasing-8fc63c176c5d98f9.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/width-bollinger-decreasing.md"
+  ],
+  "concepts": [
+    "concepts/bollinger-bands.md"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "source_id": "high-231f27b5cecee57f",
+  "page": "wiki/sources/high-231f27b5cecee57f.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 34,
+    "ranges": [
+      [
+        1,
+        34
+      ]
+    ]
+  },
+  "entities": [
+    "entities/high.md"
+  ],
+  "concepts": [
+    "concepts/raw-ohlcv.md"
+  ]
+}

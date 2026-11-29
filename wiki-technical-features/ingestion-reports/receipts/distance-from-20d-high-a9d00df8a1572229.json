@@ -1,0 +1,20 @@
+{
+  "source_id": "distance-from-20d-high-a9d00df8a1572229",
+  "page": "wiki/sources/distance-from-20d-high-a9d00df8a1572229.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/distance-from-20d-high.md"
+  ],
+  "concepts": [
+    "concepts/historical-price-position.md"
+  ]
+}

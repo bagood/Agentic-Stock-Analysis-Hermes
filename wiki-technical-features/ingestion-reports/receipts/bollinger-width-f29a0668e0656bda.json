@@ -1,0 +1,20 @@
+{
+  "source_id": "bollinger-width-f29a0668e0656bda",
+  "page": "wiki/sources/bollinger-width-f29a0668e0656bda.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/bollinger-width.md"
+  ],
+  "concepts": [
+    "concepts/bollinger-bands.md"
+  ]
+}

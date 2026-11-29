@@ -1,0 +1,20 @@
+{
+  "source_id": "supertrend-bullish-2ac1878bb5db2dfe",
+  "page": "wiki/sources/supertrend-bullish-2ac1878bb5db2dfe.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 33,
+    "ranges": [
+      [
+        1,
+        33
+      ]
+    ]
+  },
+  "entities": [
+    "entities/supertrend-bullish.md"
+  ],
+  "concepts": [
+    "concepts/supertrend.md"
+  ]
+}

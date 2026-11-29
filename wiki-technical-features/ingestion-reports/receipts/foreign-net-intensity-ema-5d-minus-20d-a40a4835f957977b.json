@@ -1,0 +1,20 @@
+{
+  "source_id": "foreign-net-intensity-ema-5d-minus-20d-a40a4835f957977b",
+  "page": "wiki/sources/foreign-net-intensity-ema-5d-minus-20d-a40a4835f957977b.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/foreign-net-intensity-ema-5d-minus-20d.md"
+  ],
+  "concepts": [
+    "concepts/foreign-flow.md"
+  ]
+}

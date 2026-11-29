@@ -1,0 +1,20 @@
+{
+  "source_id": "adx-value-06f9a3057b3cc4cf",
+  "page": "wiki/sources/adx-value-06f9a3057b3cc4cf.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/adx-value.md"
+  ],
+  "concepts": [
+    "concepts/directional-movement-and-adx.md"
+  ]
+}

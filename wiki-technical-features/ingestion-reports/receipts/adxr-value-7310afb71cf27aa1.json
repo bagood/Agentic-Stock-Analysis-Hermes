@@ -1,0 +1,20 @@
+{
+  "source_id": "adxr-value-7310afb71cf27aa1",
+  "page": "wiki/sources/adxr-value-7310afb71cf27aa1.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/adxr-value.md"
+  ],
+  "concepts": [
+    "concepts/directional-movement-and-adx.md"
+  ]
+}

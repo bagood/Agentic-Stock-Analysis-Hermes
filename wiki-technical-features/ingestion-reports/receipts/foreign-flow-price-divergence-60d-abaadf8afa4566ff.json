@@ -1,0 +1,20 @@
+{
+  "source_id": "foreign-flow-price-divergence-60d-abaadf8afa4566ff",
+  "page": "wiki/sources/foreign-flow-price-divergence-60d-abaadf8afa4566ff.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 36,
+    "ranges": [
+      [
+        1,
+        36
+      ]
+    ]
+  },
+  "entities": [
+    "entities/foreign-flow-price-divergence-60d.md"
+  ],
+  "concepts": [
+    "concepts/foreign-flow.md"
+  ]
+}

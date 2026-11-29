@@ -1,0 +1,20 @@
+{
+  "source_id": "atr-percent-14d-0da91ff67c410918",
+  "page": "wiki/sources/atr-percent-14d-0da91ff67c410918.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/atr-percent-14d.md"
+  ],
+  "concepts": [
+    "concepts/volatility.md"
+  ]
+}

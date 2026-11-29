@@ -1,0 +1,20 @@
+{
+  "source_id": "rsi-up-trend-a1c5a089b82836de",
+  "page": "wiki/sources/rsi-up-trend-a1c5a089b82836de.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/rsi-up-trend.md"
+  ],
+  "concepts": [
+    "concepts/rsi.md"
+  ]
+}

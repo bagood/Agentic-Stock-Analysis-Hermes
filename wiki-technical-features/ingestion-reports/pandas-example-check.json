@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "pandas_version": "3.1.1",
+  "python_blocks_compiled_and_executed": 4,
+  "fixture": "Synthetic, single-ticker; no actual market data",
+  "checks": [
+    "Exact field selection",
+    "Explicit date field and format",
+    "Date sorting and duplicate rejection",
+    "Missing-column rejection",
+    "Date/indicator separation",
+    "Numeric conversion-failure accounting",
+    "Missing values retained",
+    "Descriptive and grouped operations",
+    "RSI subtraction equals diff(5)",
+    "Close return equals documented ratio",
+    "Earlier history retained before date filtering",
+    "Conditional raw Close availability",
+    "Paired correlation counts"
+  ],
+  "real_data_analysis_executed": false
+}

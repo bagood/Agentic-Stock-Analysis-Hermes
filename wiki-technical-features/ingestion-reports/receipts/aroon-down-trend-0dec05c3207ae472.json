@@ -1,0 +1,20 @@
+{
+  "source_id": "aroon-down-trend-0dec05c3207ae472",
+  "page": "wiki/sources/aroon-down-trend-0dec05c3207ae472.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/aroon-down-trend.md"
+  ],
+  "concepts": [
+    "concepts/aroon.md"
+  ]
+}

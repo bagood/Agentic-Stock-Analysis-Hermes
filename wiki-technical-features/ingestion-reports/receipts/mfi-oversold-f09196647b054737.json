@@ -1,0 +1,20 @@
+{
+  "source_id": "mfi-oversold-f09196647b054737",
+  "page": "wiki/sources/mfi-oversold-f09196647b054737.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 36,
+    "ranges": [
+      [
+        1,
+        36
+      ]
+    ]
+  },
+  "entities": [
+    "entities/mfi-oversold.md"
+  ],
+  "concepts": [
+    "concepts/money-flow-index.md"
+  ]
+}

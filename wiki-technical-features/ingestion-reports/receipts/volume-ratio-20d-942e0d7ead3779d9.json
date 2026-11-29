@@ -1,0 +1,20 @@
+{
+  "source_id": "volume-ratio-20d-942e0d7ead3779d9",
+  "page": "wiki/sources/volume-ratio-20d-942e0d7ead3779d9.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/volume-ratio-20d.md"
+  ],
+  "concepts": [
+    "concepts/volume-activity.md"
+  ]
+}

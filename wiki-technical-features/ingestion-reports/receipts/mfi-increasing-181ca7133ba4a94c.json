@@ -1,0 +1,20 @@
+{
+  "source_id": "mfi-increasing-181ca7133ba4a94c",
+  "page": "wiki/sources/mfi-increasing-181ca7133ba4a94c.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/mfi-increasing.md"
+  ],
+  "concepts": [
+    "concepts/money-flow-index.md"
+  ]
+}

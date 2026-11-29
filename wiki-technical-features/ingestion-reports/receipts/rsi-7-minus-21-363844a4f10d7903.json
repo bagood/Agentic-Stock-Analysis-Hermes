@@ -1,0 +1,20 @@
+{
+  "source_id": "rsi-7-minus-21-363844a4f10d7903",
+  "page": "wiki/sources/rsi-7-minus-21-363844a4f10d7903.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/rsi-7-minus-21.md"
+  ],
+  "concepts": [
+    "concepts/rsi.md"
+  ]
+}

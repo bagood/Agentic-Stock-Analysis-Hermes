@@ -1,0 +1,20 @@
+{
+  "source_id": "open-gap-percent-a147bacdde4bfc87",
+  "page": "wiki/sources/open-gap-percent-a147bacdde4bfc87.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/open-gap-percent.md"
+  ],
+  "concepts": [
+    "concepts/price-returns-and-momentum.md"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "source_id": "on-balance-volume-decreasing-c4840f6fa222e994",
+  "page": "wiki/sources/on-balance-volume-decreasing-c4840f6fa222e994.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 34,
+    "ranges": [
+      [
+        1,
+        34
+      ]
+    ]
+  },
+  "entities": [
+    "entities/on-balance-volume-decreasing.md"
+  ],
+  "concepts": [
+    "concepts/on-balance-volume.md"
+  ]
+}

@@ -1,0 +1,81 @@
+---
+type: entity
+title: Bull Power Percent
+description: Definition, scale, history, lag, interpretation, and source-listed peers for Bull Power Percent.
+aliases: []
+created: '2026-11-14T02:02:32Z'
+generated:
+  by: llm-wiki-markdown/gpt-6
+  at: '2026-11-14T02:07:02Z'
+source_count: 2
+sources:
+- id: bull-power-percent-ef75eafe36ab89a0
+  resource: ../sources/bull-power-percent-ef75eafe36ab89a0.md
+  title: Bull Power Percent — source card
+- id: technical-feature-catalog-v1-1d2320657b931c88
+  resource: ../sources/technical-feature-catalog-v1-1d2320657b931c88.md
+  title: Technical feature catalog v1 — source
+feature_name: Bull Power Percent
+family: Elder Ray bull and bear power
+semantic_contract:
+  meaning: (High - EMA13) / Close
+  unit_scale: decimal ratio
+  lookback_sessions: EMA(13); recursive history
+  publication_lag_sessions: 0
+---
+
+# Bull Power Percent
+
+<!-- BEGIN GENERATED -->
+## Identity and definition
+
+Exact feature identifier: `Bull Power Percent`. Family: [Elder Ray bull and bear power](../concepts/elder-ray-bull-and-bear-power.md). The catalog and card give the same definition:[^technical-feature-catalog-v1-1d2320657b931c88][^bull-power-percent-ef75eafe36ab89a0]
+
+(High - EMA13) / Close[^technical-feature-catalog-v1-1d2320657b931c88][^bull-power-percent-ef75eafe36ab89a0]
+
+## Measurement contract
+
+| Property | Documented value |
+|---|---|
+| Output format / unit / scale | decimal ratio[^technical-feature-catalog-v1-1d2320657b931c88][^bull-power-percent-ef75eafe36ab89a0] |
+| History / parameters | EMA(13); recursive history[^technical-feature-catalog-v1-1d2320657b931c88][^bull-power-percent-ef75eafe36ab89a0] |
+| Publication lag (sessions) | 0[^technical-feature-catalog-v1-1d2320657b931c88][^bull-power-percent-ef75eafe36ab89a0] |
+
+## Interpretation and limitations
+
+- Read 0.02 as 2% and -0.02 as -2%. Keep the formula’s numerator and denominator when explaining the percentage.[^bull-power-percent-ef75eafe36ab89a0]
+- Distinguish power levels, prior-observation slopes, and the share of positive or negative observations. These describe different aspects of the same underlying series.[^bull-power-percent-ef75eafe36ab89a0]
+- Catalog lag 0 means no extra publication shift is specified. It does not establish that a supplied session bar is complete or that data are current.[^bull-power-percent-ef75eafe36ab89a0]
+
+Historical windows count trading observations, include the current row unless prior rows are explicit, and are not forecast horizons or guaranteed convergence warmups.[^bull-power-percent-ef75eafe36ab89a0]
+
+## Inputs and relationships
+
+The expression and history above identify the documented calculation dependencies. Intermediates such as bands, stops, EMAs or cumulative series are named terms; a related link does not guarantee a supplied value.[^bull-power-percent-ef75eafe36ab89a0]
+
+- [Bull Power Up Trend](bull-power-up-trend.md) — source-listed peer.[^bull-power-percent-ef75eafe36ab89a0]
+- [Bull Power 80% Positives](bull-power-80-percent-positives.md) — source-listed peer.[^bull-power-percent-ef75eafe36ab89a0]
+- [Bear Power Percent](bear-power-percent.md) — source-listed peer.[^bull-power-percent-ef75eafe36ab89a0]
+- [Bear Power 80% Negatives](bear-power-80-percent-negatives.md) — source-listed peer.[^bull-power-percent-ef75eafe36ab89a0]
+
+### Explicitly named formula inputs
+
+- [High](high.md) — named in the definition.[^bull-power-percent-ef75eafe36ab89a0]
+- [Close](close.md) — named in the definition.[^bull-power-percent-ef75eafe36ab89a0]
+
+> Synthesis: This list matches literal documented field names in the formula. It does not expand undocumented algorithms or reinterpret every related peer as an input. Availability must be checked in actual data.
+
+> Synthesis: For retrieval, request this exact name only after checking the actual DataFrame header. Treat the displayed unit as semantic metadata, not a storage dtype. Use the supplied feature directly when reconstruction inputs or the full algorithm are unavailable. Related peers support contextual reading; the formula, rather than a peer link, establishes a calculation dependency.
+
+[Schema and field inventory](../concepts/dataset-schema.md) · [Methodology](../concepts/feature-methodology.md) · [Pandas guidance](../concepts/schema-aware-analysis.md)
+
+## Evidence boundary
+
+> Synthesis: Two accepted source IDs support this page. The catalog was reconstructed from local cards; this meets the materialization contract without establishing independent corroboration. No data values or statistical results are asserted here.
+
+[^bull-power-percent-ef75eafe36ab89a0]: [Bull Power Percent — source card](../sources/bull-power-percent-ef75eafe36ab89a0.md)
+[^technical-feature-catalog-v1-1d2320657b931c88]: [Technical feature catalog v1 — source](../sources/technical-feature-catalog-v1-1d2320657b931c88.md)
+<!-- END GENERATED -->
+
+## Human notes
+

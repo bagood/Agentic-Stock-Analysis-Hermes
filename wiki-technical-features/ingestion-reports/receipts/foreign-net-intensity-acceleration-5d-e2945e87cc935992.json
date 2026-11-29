@@ -1,0 +1,20 @@
+{
+  "source_id": "foreign-net-intensity-acceleration-5d-e2945e87cc935992",
+  "page": "wiki/sources/foreign-net-intensity-acceleration-5d-e2945e87cc935992.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 36,
+    "ranges": [
+      [
+        1,
+        36
+      ]
+    ]
+  },
+  "entities": [
+    "entities/foreign-net-intensity-acceleration-5d.md"
+  ],
+  "concepts": [
+    "concepts/foreign-flow.md"
+  ]
+}

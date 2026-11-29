@@ -1,0 +1,11 @@
+{
+  "indexes": [
+    "wiki/index.md",
+    "wiki/concepts/index.md",
+    "wiki/entities/index.md",
+    "wiki/sources/index.md"
+  ],
+  "warnings": [
+    "sources/readme-3186c44f3efd486e.md: candidate /concepts/ticker-csv-storage.md"
+  ]
+}

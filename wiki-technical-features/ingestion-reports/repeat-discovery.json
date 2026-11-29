@@ -1,0 +1,873 @@
+{
+  "workspace": "/Users/ariabagusmustikoatmodjo/Downloads/CodingDuniawi/Python-Stuffs/AI-Research/llm-wiki-technical/wiki-technical-features",
+  "new": [],
+  "skipped": [
+    {
+      "input": "technical-features:README.md",
+      "source_id": "readme-3186c44f3efd486e"
+    },
+    {
+      "input": "technical-features:features/INDEX.md",
+      "source_id": "index-f9ec82d5e30df16f"
+    },
+    {
+      "input": "technical-features:features/README.md",
+      "source_id": "readme-5797f994a447dff6"
+    },
+    {
+      "input": "technical-features:features/accumulation-distribution-line-decreasing.md",
+      "source_id": "accumulation-distribution-line-decreasin-5c5127744fbce53b"
+    },
+    {
+      "input": "technical-features:features/accumulation-distribution-line-increasing.md",
+      "source_id": "accumulation-distribution-line-increasin-2140706fd4e5a8de"
+    },
+    {
+      "input": "technical-features:features/adl-change-5d-normalized.md",
+      "source_id": "adl-change-5d-normalized-3e28b6989553083b"
+    },
+    {
+      "input": "technical-features:features/adx-change-5d.md",
+      "source_id": "adx-change-5d-8db35eb6c69eb642"
+    },
+    {
+      "input": "technical-features:features/adx-strong-trend.md",
+      "source_id": "adx-strong-trend-d8897d6d94da8f0c"
+    },
+    {
+      "input": "technical-features:features/adx-value.md",
+      "source_id": "adx-value-06f9a3057b3cc4cf"
+    },
+    {
+      "input": "technical-features:features/adxr-value.md",
+      "source_id": "adxr-value-7310afb71cf27aa1"
+    },
+    {
+      "input": "technical-features:features/aroon-change-position.md",
+      "source_id": "aroon-change-position-93a4d8838b68e3b9"
+    },
+    {
+      "input": "technical-features:features/aroon-down-trend.md",
+      "source_id": "aroon-down-trend-0dec05c3207ae472"
+    },
+    {
+      "input": "technical-features:features/aroon-down.md",
+      "source_id": "aroon-down-e7840466633da876"
+    },
+    {
+      "input": "technical-features:features/aroon-oscillator.md",
+      "source_id": "aroon-oscillator-7b0a19983f67c0d1"
+    },
+    {
+      "input": "technical-features:features/aroon-up-trend.md",
+      "source_id": "aroon-up-trend-88b10dcb5870cc43"
+    },
+    {
+      "input": "technical-features:features/aroon-up.md",
+      "source_id": "aroon-up-4ccb9944dd1757d7"
+    },
+    {
+      "input": "technical-features:features/atr-bearish.md",
+      "source_id": "atr-bearish-c59c0d4562b580f3"
+    },
+    {
+      "input": "technical-features:features/atr-bullish.md",
+      "source_id": "atr-bullish-54f1aae3daf6babe"
+    },
+    {
+      "input": "technical-features:features/atr-percent-14d.md",
+      "source_id": "atr-percent-14d-0da91ff67c410918"
+    },
+    {
+      "input": "technical-features:features/atr-stop-distance-percent.md",
+      "source_id": "atr-stop-distance-percent-5e81f2a973ca9db1"
+    },
+    {
+      "input": "technical-features:features/bear-power-80-percent-negatives.md",
+      "source_id": "bear-power-80-percent-negatives-ea02438151e0e5ea"
+    },
+    {
+      "input": "technical-features:features/bear-power-percent.md",
+      "source_id": "bear-power-percent-df8184ee34c80864"
+    },
+    {
+      "input": "technical-features:features/bear-power-trend.md",
+      "source_id": "bear-power-trend-90757022c08b830a"
+    },
+    {
+      "input": "technical-features:features/bollinger-overbought.md",
+      "source_id": "bollinger-overbought-8d21520564770d73"
+    },
+    {
+      "input": "technical-features:features/bollinger-oversold.md",
+      "source_id": "bollinger-oversold-82dc273cc79d9838"
+    },
+    {
+      "input": "technical-features:features/bollinger-percent-b.md",
+      "source_id": "bollinger-percent-b-7d9db3ac7a663d4c"
+    },
+    {
+      "input": "technical-features:features/bollinger-width.md",
+      "source_id": "bollinger-width-f29a0668e0656bda"
+    },
+    {
+      "input": "technical-features:features/bull-power-80-percent-positives.md",
+      "source_id": "bull-power-80-percent-positives-7ac31a2a580830e5"
+    },
+    {
+      "input": "technical-features:features/bull-power-percent.md",
+      "source_id": "bull-power-percent-ef75eafe36ab89a0"
+    },
+    {
+      "input": "technical-features:features/bull-power-up-trend.md",
+      "source_id": "bull-power-up-trend-7ce3628187c9ce86"
+    },
+    {
+      "input": "technical-features:features/choppiness-index-14d.md",
+      "source_id": "choppiness-index-14d-f89f33098a155758"
+    },
+    {
+      "input": "technical-features:features/close-location-value.md",
+      "source_id": "close-location-value-e7f6b49996fe0329"
+    },
+    {
+      "input": "technical-features:features/close-to-ema-10d.md",
+      "source_id": "close-to-ema-10d-32dcecef82584d38"
+    },
+    {
+      "input": "technical-features:features/close-to-ema-20d.md",
+      "source_id": "close-to-ema-20d-c227fc99ecbb2b6f"
+    },
+    {
+      "input": "technical-features:features/close-to-ema-50d.md",
+      "source_id": "close-to-ema-50d-22ac2d3cd6ab2883"
+    },
+    {
+      "input": "technical-features:features/close-to-ema-5d.md",
+      "source_id": "close-to-ema-5d-5bfad2385d76e1e3"
+    },
+    {
+      "input": "technical-features:features/close.md",
+      "source_id": "close-e483231851895bba"
+    },
+    {
+      "input": "technical-features:features/cmf-change-5d.md",
+      "source_id": "cmf-change-5d-2131fc05097f425b"
+    },
+    {
+      "input": "technical-features:features/cmf-value.md",
+      "source_id": "cmf-value-f4507f69b72ac157"
+    },
+    {
+      "input": "technical-features:features/crossover-cmf.md",
+      "source_id": "crossover-cmf-69b98fb86d48d1d1"
+    },
+    {
+      "input": "technical-features:features/directional-index-spread.md",
+      "source_id": "directional-index-spread-6620e26fa41d240d"
+    },
+    {
+      "input": "technical-features:features/distance-from-20d-high.md",
+      "source_id": "distance-from-20d-high-a9d00df8a1572229"
+    },
+    {
+      "input": "technical-features:features/distance-from-20d-low.md",
+      "source_id": "distance-from-20d-low-e46a83ab61725463"
+    },
+    {
+      "input": "technical-features:features/distance-from-60d-high.md",
+      "source_id": "distance-from-60d-high-fddbebc4f63ea4b5"
+    },
+    {
+      "input": "technical-features:features/distance-from-60d-low.md",
+      "source_id": "distance-from-60d-low-df4f4c9e39c70bee"
+    },
+    {
+      "input": "technical-features:features/dollar-volume-ratio-20d.md",
+      "source_id": "dollar-volume-ratio-20d-7d0cc0bf704800f4"
+    },
+    {
+      "input": "technical-features:features/donchian-overbought.md",
+      "source_id": "donchian-overbought-c911c485f9d48106"
+    },
+    {
+      "input": "technical-features:features/donchian-oversold.md",
+      "source_id": "donchian-oversold-8ef99972024a5eb1"
+    },
+    {
+      "input": "technical-features:features/donchian-percent-b.md",
+      "source_id": "donchian-percent-b-da7c7e6cf4371517"
+    },
+    {
+      "input": "technical-features:features/donchian-width.md",
+      "source_id": "donchian-width-36acbe5cb5eb4dbf"
+    },
+    {
+      "input": "technical-features:features/ema-10d-to-50d-spread.md",
+      "source_id": "ema-10d-to-50d-spread-b9ee6c1e45699dfe"
+    },
+    {
+      "input": "technical-features:features/ema-5d-to-20d-spread.md",
+      "source_id": "ema-5d-to-20d-spread-664f6a248deb93e8"
+    },
+    {
+      "input": "technical-features:features/fisher-change-5d.md",
+      "source_id": "fisher-change-5d-6f2cd504dc92e494"
+    },
+    {
+      "input": "technical-features:features/fisher-down-trend.md",
+      "source_id": "fisher-down-trend-6dee3bedbbed2a07"
+    },
+    {
+      "input": "technical-features:features/fisher-reversal.md",
+      "source_id": "fisher-reversal-aa0200a1bd94710b"
+    },
+    {
+      "input": "technical-features:features/fisher-spread.md",
+      "source_id": "fisher-spread-68fa67422e42a1b9"
+    },
+    {
+      "input": "technical-features:features/fisher-transform-trigger.md",
+      "source_id": "fisher-transform-trigger-a78ad92c576aeeb1"
+    },
+    {
+      "input": "technical-features:features/fisher-transform.md",
+      "source_id": "fisher-transform-44035031608bb6fb"
+    },
+    {
+      "input": "technical-features:features/fisher-up-trend.md",
+      "source_id": "fisher-up-trend-14419d7d90160fcf"
+    },
+    {
+      "input": "technical-features:features/foreign-accumulation-day-share-10d.md",
+      "source_id": "foreign-accumulation-day-share-10d-93a92c2ebcb9b948"
+    },
+    {
+      "input": "technical-features:features/foreign-accumulation-day-share-20d.md",
+      "source_id": "foreign-accumulation-day-share-20d-101c071ac5b98568"
+    },
+    {
+      "input": "technical-features:features/foreign-accumulation-day-share-5d.md",
+      "source_id": "foreign-accumulation-day-share-5d-3b120f55e2538033"
+    },
+    {
+      "input": "technical-features:features/foreign-accumulation-day-share-60d.md",
+      "source_id": "foreign-accumulation-day-share-60d-cb5d5e54cdc6a3e1"
+    },
+    {
+      "input": "technical-features:features/foreign-buy-share-10d.md",
+      "source_id": "foreign-buy-share-10d-3d03593863278320"
+    },
+    {
+      "input": "technical-features:features/foreign-buy-share-1d.md",
+      "source_id": "foreign-buy-share-1d-6997ff7d950b627a"
+    },
+    {
+      "input": "technical-features:features/foreign-buy-share-20d.md",
+      "source_id": "foreign-buy-share-20d-b164e562c66cb34c"
+    },
+    {
+      "input": "technical-features:features/foreign-buy-share-5d.md",
+      "source_id": "foreign-buy-share-5d-ba38cd83b3085239"
+    },
+    {
+      "input": "technical-features:features/foreign-buy-share-60d.md",
+      "source_id": "foreign-buy-share-60d-5dcfec9ed3c09e25"
+    },
+    {
+      "input": "technical-features:features/foreign-flow-price-divergence-20d.md",
+      "source_id": "foreign-flow-price-divergence-20d-e761953c489c1777"
+    },
+    {
+      "input": "technical-features:features/foreign-flow-price-divergence-60d.md",
+      "source_id": "foreign-flow-price-divergence-60d-abaadf8afa4566ff"
+    },
+    {
+      "input": "technical-features:features/foreign-flow-return-correlation-20d.md",
+      "source_id": "foreign-flow-return-correlation-20d-c92bd2740212a53d"
+    },
+    {
+      "input": "technical-features:features/foreign-flow-return-correlation-60d.md",
+      "source_id": "foreign-flow-return-correlation-60d-33e69ccff4d15241"
+    },
+    {
+      "input": "technical-features:features/foreign-net-flow-signed-log.md",
+      "source_id": "foreign-net-flow-signed-log-1cfe36be9ec80d51"
+    },
+    {
+      "input": "technical-features:features/foreign-net-flow-zscore-10d.md",
+      "source_id": "foreign-net-flow-zscore-10d-f90991fc97bd29e7"
+    },
+    {
+      "input": "technical-features:features/foreign-net-flow-zscore-20d.md",
+      "source_id": "foreign-net-flow-zscore-20d-9a51e2c15ad5ed22"
+    },
+    {
+      "input": "technical-features:features/foreign-net-flow-zscore-5d.md",
+      "source_id": "foreign-net-flow-zscore-5d-e60c0f501cdbd0eb"
+    },
+    {
+      "input": "technical-features:features/foreign-net-flow-zscore-60d.md",
+      "source_id": "foreign-net-flow-zscore-60d-01387f5210689cd8"
+    },
+    {
+      "input": "technical-features:features/foreign-net-intensity-10d.md",
+      "source_id": "foreign-net-intensity-10d-2b818723d59fcb43"
+    },
+    {
+      "input": "technical-features:features/foreign-net-intensity-1d.md",
+      "source_id": "foreign-net-intensity-1d-359f41a12b3684b9"
+    },
+    {
+      "input": "technical-features:features/foreign-net-intensity-20d.md",
+      "source_id": "foreign-net-intensity-20d-f6b68c8248d98872"
+    },
+    {
+      "input": "technical-features:features/foreign-net-intensity-5d.md",
+      "source_id": "foreign-net-intensity-5d-172f9ee38a2c137f"
+    },
+    {
+      "input": "technical-features:features/foreign-net-intensity-60d.md",
+      "source_id": "foreign-net-intensity-60d-95ed27ee19be0151"
+    },
+    {
+      "input": "technical-features:features/foreign-net-intensity-acceleration-5d.md",
+      "source_id": "foreign-net-intensity-acceleration-5d-e2945e87cc935992"
+    },
+    {
+      "input": "technical-features:features/foreign-net-intensity-ema-5d-minus-20d.md",
+      "source_id": "foreign-net-intensity-ema-5d-minus-20d-a40a4835f957977b"
+    },
+    {
+      "input": "technical-features:features/foreign-net-value-intensity-10d.md",
+      "source_id": "foreign-net-value-intensity-10d-f74accb807f7c530"
+    },
+    {
+      "input": "technical-features:features/foreign-net-value-intensity-20d.md",
+      "source_id": "foreign-net-value-intensity-20d-9ca97cbcb9689628"
+    },
+    {
+      "input": "technical-features:features/foreign-net-value-intensity-5d.md",
+      "source_id": "foreign-net-value-intensity-5d-bc1d1020b7953ddb"
+    },
+    {
+      "input": "technical-features:features/foreign-net-value-intensity-60d.md",
+      "source_id": "foreign-net-value-intensity-60d-ab60144eb2b96daa"
+    },
+    {
+      "input": "technical-features:features/foreign-participation-10d.md",
+      "source_id": "foreign-participation-10d-9e6700cd4cc75440"
+    },
+    {
+      "input": "technical-features:features/foreign-participation-1d.md",
+      "source_id": "foreign-participation-1d-4be87d5fb32639d8"
+    },
+    {
+      "input": "technical-features:features/foreign-participation-20d.md",
+      "source_id": "foreign-participation-20d-88b63e41f67941ce"
+    },
+    {
+      "input": "technical-features:features/foreign-participation-5d.md",
+      "source_id": "foreign-participation-5d-9a60304e21826089"
+    },
+    {
+      "input": "technical-features:features/foreign-participation-60d.md",
+      "source_id": "foreign-participation-60d-5009075ad5e33bdb"
+    },
+    {
+      "input": "technical-features:features/foreign-sell-share-10d.md",
+      "source_id": "foreign-sell-share-10d-9b9d11aafaa00076"
+    },
+    {
+      "input": "technical-features:features/foreign-sell-share-1d.md",
+      "source_id": "foreign-sell-share-1d-9b38835e8a5c8799"
+    },
+    {
+      "input": "technical-features:features/foreign-sell-share-20d.md",
+      "source_id": "foreign-sell-share-20d-f7e25b3fdafd874a"
+    },
+    {
+      "input": "technical-features:features/foreign-sell-share-5d.md",
+      "source_id": "foreign-sell-share-5d-3785a4a2cbe16587"
+    },
+    {
+      "input": "technical-features:features/foreign-sell-share-60d.md",
+      "source_id": "foreign-sell-share-60d-d98263506fbdfa45"
+    },
+    {
+      "input": "technical-features:features/high-low-range-percent.md",
+      "source_id": "high-low-range-percent-29f68b32f1bf28b2"
+    },
+    {
+      "input": "technical-features:features/high.md",
+      "source_id": "high-231f27b5cecee57f"
+    },
+    {
+      "input": "technical-features:features/hurst-exponent-100d.md",
+      "source_id": "hurst-exponent-100d-6f5762ed3ebfcd26"
+    },
+    {
+      "input": "technical-features:features/intraday-return-percent.md",
+      "source_id": "intraday-return-percent-edb4a51db484843f"
+    },
+    {
+      "input": "technical-features:features/keltner-overbought.md",
+      "source_id": "keltner-overbought-865e14d5775f9db9"
+    },
+    {
+      "input": "technical-features:features/keltner-oversold.md",
+      "source_id": "keltner-oversold-664ff7487bbe20ac"
+    },
+    {
+      "input": "technical-features:features/keltner-percent-b.md",
+      "source_id": "keltner-percent-b-8078b869e557a5c0"
+    },
+    {
+      "input": "technical-features:features/keltner-width.md",
+      "source_id": "keltner-width-a428a53794cb52b8"
+    },
+    {
+      "input": "technical-features:features/log-return-10d.md",
+      "source_id": "log-return-10d-c6b6d87cc767ee37"
+    },
+    {
+      "input": "technical-features:features/log-return-1d.md",
+      "source_id": "log-return-1d-7cb66530802f3b1c"
+    },
+    {
+      "input": "technical-features:features/log-return-20d.md",
+      "source_id": "log-return-20d-cfab14a1a03cc63a"
+    },
+    {
+      "input": "technical-features:features/log-return-3d.md",
+      "source_id": "log-return-3d-eea0b7c9744947a3"
+    },
+    {
+      "input": "technical-features:features/log-return-5d.md",
+      "source_id": "log-return-5d-f1f7413a7912a5c7"
+    },
+    {
+      "input": "technical-features:features/low.md",
+      "source_id": "low-a87335acda17fa6a"
+    },
+    {
+      "input": "technical-features:features/macd-histogram-change-5d.md",
+      "source_id": "macd-histogram-change-5d-654cece602253071"
+    },
+    {
+      "input": "technical-features:features/macd-histogram-percent.md",
+      "source_id": "macd-histogram-percent-39ea3f7efbbdf7fe"
+    },
+    {
+      "input": "technical-features:features/macd-near-0.md",
+      "source_id": "macd-near-0-8ace6cd29f42335d"
+    },
+    {
+      "input": "technical-features:features/macd-non-near-0-negative.md",
+      "source_id": "macd-non-near-0-negative-946008fa57c20050"
+    },
+    {
+      "input": "technical-features:features/macd-non-near-0-positive.md",
+      "source_id": "macd-non-near-0-positive-d08a84604e27101c"
+    },
+    {
+      "input": "technical-features:features/macd-percent.md",
+      "source_id": "macd-percent-b68c9557a599c629"
+    },
+    {
+      "input": "technical-features:features/macd-signal-percent.md",
+      "source_id": "macd-signal-percent-b638939e3673f84a"
+    },
+    {
+      "input": "technical-features:features/mfi-decreasing.md",
+      "source_id": "mfi-decreasing-1f7e6381508de511"
+    },
+    {
+      "input": "technical-features:features/mfi-increasing.md",
+      "source_id": "mfi-increasing-181ca7133ba4a94c"
+    },
+    {
+      "input": "technical-features:features/mfi-overbought.md",
+      "source_id": "mfi-overbought-8bac9302a7853946"
+    },
+    {
+      "input": "technical-features:features/mfi-oversold.md",
+      "source_id": "mfi-oversold-f09196647b054737"
+    },
+    {
+      "input": "technical-features:features/mfi-value.md",
+      "source_id": "mfi-value-94604e5c071d7d82"
+    },
+    {
+      "input": "technical-features:features/minus-directional-index.md",
+      "source_id": "minus-directional-index-82706556d4294784"
+    },
+    {
+      "input": "technical-features:features/negative-cmf.md",
+      "source_id": "negative-cmf-ae994bd036056b8b"
+    },
+    {
+      "input": "technical-features:features/non-regular-average-trade-value-1d.md",
+      "source_id": "non-regular-average-trade-value-1d-5599ec6f8de0875a"
+    },
+    {
+      "input": "technical-features:features/non-regular-average-trade-volume-1d.md",
+      "source_id": "non-regular-average-trade-volume-1d-57e6074be655715b"
+    },
+    {
+      "input": "technical-features:features/non-regular-block-activity.md",
+      "source_id": "non-regular-block-activity-57e526a26a8ccac2"
+    },
+    {
+      "input": "technical-features:features/non-regular-frequency-zscore-20d.md",
+      "source_id": "non-regular-frequency-zscore-20d-2b89bf0af2b79fe8"
+    },
+    {
+      "input": "technical-features:features/non-regular-frequency-zscore-5d.md",
+      "source_id": "non-regular-frequency-zscore-5d-bb48d97897ce6d04"
+    },
+    {
+      "input": "technical-features:features/non-regular-frequency-zscore-60d.md",
+      "source_id": "non-regular-frequency-zscore-60d-b4def86e60e8c3a5"
+    },
+    {
+      "input": "technical-features:features/non-regular-value-share-1d.md",
+      "source_id": "non-regular-value-share-1d-631d22ce29fc4c86"
+    },
+    {
+      "input": "technical-features:features/non-regular-value-share-20d.md",
+      "source_id": "non-regular-value-share-20d-36645b4fc3ef4a2f"
+    },
+    {
+      "input": "technical-features:features/non-regular-value-share-5d.md",
+      "source_id": "non-regular-value-share-5d-7ddd36cef97a5170"
+    },
+    {
+      "input": "technical-features:features/non-regular-value-share-60d.md",
+      "source_id": "non-regular-value-share-60d-bc4e28f114ae5c0f"
+    },
+    {
+      "input": "technical-features:features/non-regular-value-zscore-20d.md",
+      "source_id": "non-regular-value-zscore-20d-afbacbe5e9df7dec"
+    },
+    {
+      "input": "technical-features:features/non-regular-value-zscore-5d.md",
+      "source_id": "non-regular-value-zscore-5d-357e892d191456e8"
+    },
+    {
+      "input": "technical-features:features/non-regular-value-zscore-60d.md",
+      "source_id": "non-regular-value-zscore-60d-ed309b2a54bf3e4b"
+    },
+    {
+      "input": "technical-features:features/non-regular-volume-share-1d.md",
+      "source_id": "non-regular-volume-share-1d-ea63f354adf3aa64"
+    },
+    {
+      "input": "technical-features:features/non-regular-volume-share-20d.md",
+      "source_id": "non-regular-volume-share-20d-43f60a56df7a7d9d"
+    },
+    {
+      "input": "technical-features:features/non-regular-volume-share-5d.md",
+      "source_id": "non-regular-volume-share-5d-7212883ab536c99f"
+    },
+    {
+      "input": "technical-features:features/non-regular-volume-share-60d.md",
+      "source_id": "non-regular-volume-share-60d-5e7237ec0eb504d8"
+    },
+    {
+      "input": "technical-features:features/non-regular-volume-zscore-20d.md",
+      "source_id": "non-regular-volume-zscore-20d-064134bd57176dd3"
+    },
+    {
+      "input": "technical-features:features/non-regular-volume-zscore-5d.md",
+      "source_id": "non-regular-volume-zscore-5d-5d392c76cc8d22dc"
+    },
+    {
+      "input": "technical-features:features/non-regular-volume-zscore-60d.md",
+      "source_id": "non-regular-volume-zscore-60d-9a5928b40a4b7721"
+    },
+    {
+      "input": "technical-features:features/obv-change-5d-normalized.md",
+      "source_id": "obv-change-5d-normalized-346855859db0b4ed"
+    },
+    {
+      "input": "technical-features:features/obv-to-ma20-ratio.md",
+      "source_id": "obv-to-ma20-ratio-c2d23566c19a630d"
+    },
+    {
+      "input": "technical-features:features/on-balance-volume-decreasing.md",
+      "source_id": "on-balance-volume-decreasing-c4840f6fa222e994"
+    },
+    {
+      "input": "technical-features:features/on-balance-volume-increasing.md",
+      "source_id": "on-balance-volume-increasing-819bc7853f9f5b54"
+    },
+    {
+      "input": "technical-features:features/open-gap-percent.md",
+      "source_id": "open-gap-percent-a147bacdde4bfc87"
+    },
+    {
+      "input": "technical-features:features/open.md",
+      "source_id": "open-a584b301792805ee"
+    },
+    {
+      "input": "technical-features:features/plus-directional-index.md",
+      "source_id": "plus-directional-index-246752faebab2719"
+    },
+    {
+      "input": "technical-features:features/positive-cmf.md",
+      "source_id": "positive-cmf-f25d9bc4a51c3fda"
+    },
+    {
+      "input": "technical-features:features/positive-direction.md",
+      "source_id": "positive-direction-0bcec9338ebe2ab8"
+    },
+    {
+      "input": "technical-features:features/price-momentum-10d.md",
+      "source_id": "price-momentum-10d-e310f00de7c4c61d"
+    },
+    {
+      "input": "technical-features:features/price-momentum-20d.md",
+      "source_id": "price-momentum-20d-b6b17bf6b6b033cc"
+    },
+    {
+      "input": "technical-features:features/price-momentum-5d.md",
+      "source_id": "price-momentum-5d-9b4c376776d12300"
+    },
+    {
+      "input": "technical-features:features/price-volume-divergence-20d.md",
+      "source_id": "price-volume-divergence-20d-479884a35beae7b4"
+    },
+    {
+      "input": "technical-features:features/price-zscore-20d.md",
+      "source_id": "price-zscore-20d-faf375113dd47eaa"
+    },
+    {
+      "input": "technical-features:features/price-zscore-60d.md",
+      "source_id": "price-zscore-60d-69ae0b0af292341e"
+    },
+    {
+      "input": "technical-features:features/pvo-histogram-change-5d.md",
+      "source_id": "pvo-histogram-change-5d-cdec47ce27012f46"
+    },
+    {
+      "input": "technical-features:features/pvo-histogram.md",
+      "source_id": "pvo-histogram-7594ad0970594dd1"
+    },
+    {
+      "input": "technical-features:features/pvo-positive.md",
+      "source_id": "pvo-positive-9b2ee89577247318"
+    },
+    {
+      "input": "technical-features:features/pvo-signal.md",
+      "source_id": "pvo-signal-9372441fd37d5d93"
+    },
+    {
+      "input": "technical-features:features/pvo-value.md",
+      "source_id": "pvo-value-3218f48141fc55fa"
+    },
+    {
+      "input": "technical-features:features/realized-volatility-20d.md",
+      "source_id": "realized-volatility-20d-303d7bd207d7f544"
+    },
+    {
+      "input": "technical-features:features/realized-volatility-5d.md",
+      "source_id": "realized-volatility-5d-26fa6fb2eae45a35"
+    },
+    {
+      "input": "technical-features:features/realized-volatility-60d.md",
+      "source_id": "realized-volatility-60d-a3a0424c807130a7"
+    },
+    {
+      "input": "technical-features:features/regime-choppy.md",
+      "source_id": "regime-choppy-05978126988f735d"
+    },
+    {
+      "input": "technical-features:features/regime-mean-reverting.md",
+      "source_id": "regime-mean-reverting-8fba8ed0d687df08"
+    },
+    {
+      "input": "technical-features:features/regime-persistent.md",
+      "source_id": "regime-persistent-fb1b575803eec72c"
+    },
+    {
+      "input": "technical-features:features/regime-trending.md",
+      "source_id": "regime-trending-0a88e7c9fa2f1051"
+    },
+    {
+      "input": "technical-features:features/return-volume-correlation-20d.md",
+      "source_id": "return-volume-correlation-20d-8d61638a384656e3"
+    },
+    {
+      "input": "technical-features:features/return-volume-correlation-60d.md",
+      "source_id": "return-volume-correlation-60d-901b1cfd2fd2789b"
+    },
+    {
+      "input": "technical-features:features/rsi-21.md",
+      "source_id": "rsi-21-f6f96a800d686c10"
+    },
+    {
+      "input": "technical-features:features/rsi-7-minus-21.md",
+      "source_id": "rsi-7-minus-21-363844a4f10d7903"
+    },
+    {
+      "input": "technical-features:features/rsi-7.md",
+      "source_id": "rsi-7-dc7904ff6c6c8a86"
+    },
+    {
+      "input": "technical-features:features/rsi-down-trend.md",
+      "source_id": "rsi-down-trend-743eb4b75b660dfd"
+    },
+    {
+      "input": "technical-features:features/rsi-rate-of-change-10.md",
+      "source_id": "rsi-rate-of-change-10-144a726ca5c253d9"
+    },
+    {
+      "input": "technical-features:features/rsi-rate-of-change-5.md",
+      "source_id": "rsi-rate-of-change-5-f3fdb873e1cd222f"
+    },
+    {
+      "input": "technical-features:features/rsi-up-trend.md",
+      "source_id": "rsi-up-trend-a1c5a089b82836de"
+    },
+    {
+      "input": "technical-features:features/rsi-value.md",
+      "source_id": "rsi-value-2cdbd18637f678d7"
+    },
+    {
+      "input": "technical-features:features/stochastic-d-value.md",
+      "source_id": "stochastic-d-value-080a661cb5c062ba"
+    },
+    {
+      "input": "technical-features:features/stochastic-j.md",
+      "source_id": "stochastic-j-c99d993aadb77fc5"
+    },
+    {
+      "input": "technical-features:features/stochastic-k-minus-d.md",
+      "source_id": "stochastic-k-minus-d-762eab66ba7774c3"
+    },
+    {
+      "input": "technical-features:features/stochastic-k-value.md",
+      "source_id": "stochastic-k-value-20500022c94f93e0"
+    },
+    {
+      "input": "technical-features:features/stochastic-oscillator-overbought.md",
+      "source_id": "stochastic-oscillator-overbought-d0700d666a955c4a"
+    },
+    {
+      "input": "technical-features:features/stochastic-oscillator-oversold.md",
+      "source_id": "stochastic-oscillator-oversold-9df7f8314c55b15d"
+    },
+    {
+      "input": "technical-features:features/strong-negative-cmf.md",
+      "source_id": "strong-negative-cmf-820ea1ac31098c90"
+    },
+    {
+      "input": "technical-features:features/strong-positive-cmf.md",
+      "source_id": "strong-positive-cmf-527cb72a2f6a1a31"
+    },
+    {
+      "input": "technical-features:features/supertrend-bearish.md",
+      "source_id": "supertrend-bearish-baa1cce2ca460769"
+    },
+    {
+      "input": "technical-features:features/supertrend-bullish.md",
+      "source_id": "supertrend-bullish-2ac1878bb5db2dfe"
+    },
+    {
+      "input": "technical-features:features/supertrend-change.md",
+      "source_id": "supertrend-change-65124dcb95db1c11"
+    },
+    {
+      "input": "technical-features:features/up-volume-share-20d.md",
+      "source_id": "up-volume-share-20d-fc89bd6456b20391"
+    },
+    {
+      "input": "technical-features:features/volatility-20d-to-60d-ratio.md",
+      "source_id": "volatility-20d-to-60d-ratio-f3d971a087721d87"
+    },
+    {
+      "input": "technical-features:features/volatility-5d-to-20d-ratio.md",
+      "source_id": "volatility-5d-to-20d-ratio-6a052590cd36c1f0"
+    },
+    {
+      "input": "technical-features:features/volume-change-1d.md",
+      "source_id": "volume-change-1d-698355a5148f6480"
+    },
+    {
+      "input": "technical-features:features/volume-change-5d.md",
+      "source_id": "volume-change-5d-3bff3ce5f26118c6"
+    },
+    {
+      "input": "technical-features:features/volume-ratio-20d.md",
+      "source_id": "volume-ratio-20d-942e0d7ead3779d9"
+    },
+    {
+      "input": "technical-features:features/volume-zscore-20d.md",
+      "source_id": "volume-zscore-20d-e673609330670838"
+    },
+    {
+      "input": "technical-features:features/volume-zscore-60d.md",
+      "source_id": "volume-zscore-60d-ce10f581504fc905"
+    },
+    {
+      "input": "technical-features:features/volume.md",
+      "source_id": "volume-2680fdb2783b68cc"
+    },
+    {
+      "input": "technical-features:features/vortex-negative.md",
+      "source_id": "vortex-negative-4ef3c1aeddbd5a85"
+    },
+    {
+      "input": "technical-features:features/vortex-positive-direction.md",
+      "source_id": "vortex-positive-direction-60da1c252352935d"
+    },
+    {
+      "input": "technical-features:features/vortex-positive.md",
+      "source_id": "vortex-positive-01bfca5c30b71844"
+    },
+    {
+      "input": "technical-features:features/vortex-spread.md",
+      "source_id": "vortex-spread-72574ea13902d126"
+    },
+    {
+      "input": "technical-features:features/width-bollinger-decreasing.md",
+      "source_id": "width-bollinger-decreasing-8fc63c176c5d98f9"
+    },
+    {
+      "input": "technical-features:features/width-bollinger-increasing.md",
+      "source_id": "width-bollinger-increasing-ad18e7ade61314be"
+    },
+    {
+      "input": "technical-features:features/width-donchian-decreasing.md",
+      "source_id": "width-donchian-decreasing-24bca532102dbe21"
+    },
+    {
+      "input": "technical-features:features/width-donchian-increasing.md",
+      "source_id": "width-donchian-increasing-73b58236af259c34"
+    },
+    {
+      "input": "technical-features:features/width-keltner-decreasing.md",
+      "source_id": "width-keltner-decreasing-f2aa406bdd08574c"
+    },
+    {
+      "input": "technical-features:features/width-keltner-increasing.md",
+      "source_id": "width-keltner-increasing-6aa69f914e635d11"
+    },
+    {
+      "input": "technical-features:technical_feature_catalog_v1.json",
+      "source_id": "technical-feature-catalog-v1-1d2320657b931c88"
+    },
+    {
+      "input": "technical-features:technical_indicator_features.txt",
+      "source_id": "technical-indicator-features-f987a0060aa4c002"
+    }
+  ],
+  "aliases": [],
+  "changed": [],
+  "errors": [],
+  "pending": [],
+  "blocked": [],
+  "manual_changes": [],
+  "pending_tail": false
+}

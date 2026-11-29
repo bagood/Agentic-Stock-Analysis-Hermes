@@ -1,0 +1,20 @@
+{
+  "source_id": "fisher-change-5d-6f2cd504dc92e494",
+  "page": "wiki/sources/fisher-change-5d-6f2cd504dc92e494.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 34,
+    "ranges": [
+      [
+        1,
+        34
+      ]
+    ]
+  },
+  "entities": [
+    "entities/fisher-change-5d.md"
+  ],
+  "concepts": [
+    "concepts/fisher-transform.md"
+  ]
+}

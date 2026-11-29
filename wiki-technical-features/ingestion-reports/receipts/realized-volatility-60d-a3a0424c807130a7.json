@@ -1,0 +1,20 @@
+{
+  "source_id": "realized-volatility-60d-a3a0424c807130a7",
+  "page": "wiki/sources/realized-volatility-60d-a3a0424c807130a7.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/realized-volatility-60d.md"
+  ],
+  "concepts": [
+    "concepts/volatility.md"
+  ]
+}

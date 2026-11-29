@@ -1,0 +1,15 @@
+{
+  "corpus": "technical-features",
+  "input_root": "instructions",
+  "output_directory": "wiki-technical-features",
+  "extensions": [
+    ".md",
+    ".json",
+    ".txt"
+  ],
+  "entry_point": "wiki/index.md",
+  "adapter": "operations/ingest_collection.py",
+  "skill": ".agents/skills/llm-wiki-markdown/SKILL.md",
+  "source_interpretation": "reference documentation only",
+  "threshold": 2
+}

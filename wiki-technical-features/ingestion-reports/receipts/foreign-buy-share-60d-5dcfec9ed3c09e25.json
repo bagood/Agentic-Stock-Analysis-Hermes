@@ -1,0 +1,20 @@
+{
+  "source_id": "foreign-buy-share-60d-5dcfec9ed3c09e25",
+  "page": "wiki/sources/foreign-buy-share-60d-5dcfec9ed3c09e25.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/foreign-buy-share-60d.md"
+  ],
+  "concepts": [
+    "concepts/foreign-flow.md"
+  ]
+}

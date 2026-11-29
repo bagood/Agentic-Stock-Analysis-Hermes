@@ -1,0 +1,20 @@
+{
+  "source_id": "aroon-up-4ccb9944dd1757d7",
+  "page": "wiki/sources/aroon-up-4ccb9944dd1757d7.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 34,
+    "ranges": [
+      [
+        1,
+        34
+      ]
+    ]
+  },
+  "entities": [
+    "entities/aroon-up.md"
+  ],
+  "concepts": [
+    "concepts/aroon.md"
+  ]
+}

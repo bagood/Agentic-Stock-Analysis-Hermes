@@ -1,0 +1,20 @@
+{
+  "source_id": "bull-power-up-trend-7ce3628187c9ce86",
+  "page": "wiki/sources/bull-power-up-trend-7ce3628187c9ce86.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/bull-power-up-trend.md"
+  ],
+  "concepts": [
+    "concepts/elder-ray-bull-and-bear-power.md"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "source_id": "non-regular-value-share-1d-631d22ce29fc4c86",
+  "page": "wiki/sources/non-regular-value-share-1d-631d22ce29fc4c86.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 36,
+    "ranges": [
+      [
+        1,
+        36
+      ]
+    ]
+  },
+  "entities": [
+    "entities/non-regular-value-share-1d.md"
+  ],
+  "concepts": [
+    "concepts/non-regular-trading.md"
+  ]
+}

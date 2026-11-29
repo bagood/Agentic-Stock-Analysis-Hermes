@@ -1,0 +1,20 @@
+{
+  "source_id": "log-return-20d-cfab14a1a03cc63a",
+  "page": "wiki/sources/log-return-20d-cfab14a1a03cc63a.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/log-return-20d.md"
+  ],
+  "concepts": [
+    "concepts/price-returns-and-momentum.md"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source_id": "readme-5797f994a447dff6",
+  "page": "wiki/sources/readme-5797f994a447dff6.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 60,
+    "ranges": [
+      [
+        1,
+        60
+      ]
+    ]
+  },
+  "entities": [],
+  "concepts": [
+    "concepts/dataset-schema.md",
+    "concepts/feature-methodology.md",
+    "concepts/analytical-interpretation.md",
+    "concepts/schema-aware-analysis.md"
+  ]
+}

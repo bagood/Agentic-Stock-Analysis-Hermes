@@ -1,0 +1,20 @@
+{
+  "source_id": "donchian-oversold-8ef99972024a5eb1",
+  "page": "wiki/sources/donchian-oversold-8ef99972024a5eb1.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 36,
+    "ranges": [
+      [
+        1,
+        36
+      ]
+    ]
+  },
+  "entities": [
+    "entities/donchian-oversold.md"
+  ],
+  "concepts": [
+    "concepts/donchian-channel.md"
+  ]
+}

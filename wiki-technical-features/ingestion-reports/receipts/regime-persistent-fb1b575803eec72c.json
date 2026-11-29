@@ -1,0 +1,20 @@
+{
+  "source_id": "regime-persistent-fb1b575803eec72c",
+  "page": "wiki/sources/regime-persistent-fb1b575803eec72c.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/regime-persistent.md"
+  ],
+  "concepts": [
+    "concepts/market-regime.md"
+  ]
+}

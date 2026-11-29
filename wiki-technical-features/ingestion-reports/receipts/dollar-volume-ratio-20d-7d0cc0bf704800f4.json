@@ -1,0 +1,20 @@
+{
+  "source_id": "dollar-volume-ratio-20d-7d0cc0bf704800f4",
+  "page": "wiki/sources/dollar-volume-ratio-20d-7d0cc0bf704800f4.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 36,
+    "ranges": [
+      [
+        1,
+        36
+      ]
+    ]
+  },
+  "entities": [
+    "entities/dollar-volume-ratio-20d.md"
+  ],
+  "concepts": [
+    "concepts/volume-activity.md"
+  ]
+}

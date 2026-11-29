@@ -1,0 +1,29 @@
+{
+  "skill": ".agents/skills/llm-wiki-markdown/SKILL.md",
+  "collection_override": "Explicit task includes JSON and text; only discovery/attachment source classification is extended by operations/ingest_collection.py.",
+  "reviewed_local_contracts": {
+    ".agents/skills/llm-wiki-markdown/SKILL.md": "fc5678bfc45e43ed4cbed391ae1bb8146c31b53f6ed794c90e8a2ba2e8c2e72b",
+    ".agents/skills/llm-wiki-markdown/assets/page-templates/concept.md": "eb27e277e01acba78c949bba88edcf2b3603361cd44805b6dde94c5da6eabbb9",
+    ".agents/skills/llm-wiki-markdown/assets/page-templates/entity.md": "7fca5b24b1ade5a59ed7c4a0fb09ca89d6051bb29e7214e0a47af143b5c2df9e",
+    ".agents/skills/llm-wiki-markdown/assets/page-templates/overview.md": "bc5df1850f4c2d658a06e2fea1b6ce7a9a86924f1922605dc16ad227c11143a7",
+    ".agents/skills/llm-wiki-markdown/assets/page-templates/source.md": "a321dc34e921d21fc742cb0ea98db1d179cbe64b878518f253c6486f433050c1",
+    ".agents/skills/llm-wiki-markdown/references/conventions.md": "4ff30b8f45891288bd06de9d2822fcddff4edace3e164c80921ad546510ebe85",
+    ".agents/skills/llm-wiki-markdown/references/okf-spec.json": "71b1b1024e95aebfe96b8a96bd7ab84076fd7b2cf30a321d804eeeb99f30a146",
+    ".agents/skills/llm-wiki-markdown/references/pages.md": "e58eaedb8224c871c1d839696fe451ae621e2564342df028d937062854d3aa7d",
+    ".agents/skills/llm-wiki-markdown/references/sources.md": "a6dd4ce28a5cc4851b3aed8616f100f75d6beb39bfb1fa038087c063f7e7b8cc",
+    ".agents/skills/llm-wiki-markdown/references/workflows.md": "e7f8fcdd84fec4bcdc20c68677a2bcd9d193e2e5230dad68d7b49c1d965abb3c",
+    ".agents/skills/llm-wiki-markdown/scripts/build_index_md.py": "e9aa9c3d40232e2df0c5f69fb34223d7c87b1fc98e8128d85cf4be2124a13b4c",
+    ".agents/skills/llm-wiki-markdown/scripts/common.py": "f0bfbf446640647fe956cb74445937cfd06a996417562b9af3aa005c73f1d4e9",
+    ".agents/skills/llm-wiki-markdown/scripts/count_mentions.py": "da2112fb79064c65e4dc4e4d57bbdcae9d9891fbd84ff70b21dbc6e1c7c31ad7",
+    ".agents/skills/llm-wiki-markdown/scripts/ingest_markdown.py": "6d701c930668c137cf4bbf16c12cc1e746c55b238715e4588954834aa4ad51da",
+    ".agents/skills/llm-wiki-markdown/scripts/validate_wiki.py": "24d32449832e71aa7679650d657d50049b76b88166685aea6b82744cb9a5ff28"
+  },
+  "upstream_spec": {
+    "okf_version": "0.2",
+    "checked_on": "2026-10-05",
+    "spec_commit": "0b87c52c6ef999286c745e19998fdfcd03d5dbee",
+    "spec_url": "https://raw.githubusercontent.com/GoogleCloudPlatform/open-knowledge-format/0b87c52c6ef999286c745e19998fdfcd03d5dbee/SPEC.md",
+    "sha256": "26aa5da029278939f914e578107242d9607d4f2dc5fe153272b82f9ed1030101",
+    "profile": "Markdown LLM Wiki; see conventions.md"
+  }
+}

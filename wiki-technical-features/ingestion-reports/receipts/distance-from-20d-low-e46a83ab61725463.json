@@ -1,0 +1,20 @@
+{
+  "source_id": "distance-from-20d-low-e46a83ab61725463",
+  "page": "wiki/sources/distance-from-20d-low-e46a83ab61725463.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/distance-from-20d-low.md"
+  ],
+  "concepts": [
+    "concepts/historical-price-position.md"
+  ]
+}

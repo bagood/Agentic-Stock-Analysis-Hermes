@@ -1,0 +1,20 @@
+{
+  "source_id": "fisher-transform-trigger-a78ad92c576aeeb1",
+  "page": "wiki/sources/fisher-transform-trigger-a78ad92c576aeeb1.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 34,
+    "ranges": [
+      [
+        1,
+        34
+      ]
+    ]
+  },
+  "entities": [
+    "entities/fisher-transform-trigger.md"
+  ],
+  "concepts": [
+    "concepts/fisher-transform.md"
+  ]
+}

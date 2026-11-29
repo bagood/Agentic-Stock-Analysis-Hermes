@@ -1,0 +1,20 @@
+{
+  "source_id": "price-zscore-60d-69ae0b0af292341e",
+  "page": "wiki/sources/price-zscore-60d-69ae0b0af292341e.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/price-zscore-60d.md"
+  ],
+  "concepts": [
+    "concepts/historical-price-position.md"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "source_id": "obv-to-ma20-ratio-c2d23566c19a630d",
+  "page": "wiki/sources/obv-to-ma20-ratio-c2d23566c19a630d.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/obv-to-ma20-ratio.md"
+  ],
+  "concepts": [
+    "concepts/on-balance-volume.md"
+  ]
+}

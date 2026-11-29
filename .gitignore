@@ -1,0 +1,29 @@
+# Local environment variables and credentials
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+
+# Python bytecode, virtual environments, and tooling caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Generated stock analysis reports
+/upsideAnalysis/
+
+# Local Docker Compose overrides
+/compose.override.yaml
+/compose.override.yml
+
+# OS metadata
+.DS_Store
+Thumbs.db

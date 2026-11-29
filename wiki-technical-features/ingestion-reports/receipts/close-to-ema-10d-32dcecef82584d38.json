@@ -1,0 +1,20 @@
+{
+  "source_id": "close-to-ema-10d-32dcecef82584d38",
+  "page": "wiki/sources/close-to-ema-10d-32dcecef82584d38.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/close-to-ema-10d.md"
+  ],
+  "concepts": [
+    "concepts/moving-average-distance-and-spread.md"
+  ]
+}

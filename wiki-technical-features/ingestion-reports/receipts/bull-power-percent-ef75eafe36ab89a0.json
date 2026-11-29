@@ -1,0 +1,20 @@
+{
+  "source_id": "bull-power-percent-ef75eafe36ab89a0",
+  "page": "wiki/sources/bull-power-percent-ef75eafe36ab89a0.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/bull-power-percent.md"
+  ],
+  "concepts": [
+    "concepts/elder-ray-bull-and-bear-power.md"
+  ]
+}

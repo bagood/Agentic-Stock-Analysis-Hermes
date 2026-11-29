@@ -1,0 +1,20 @@
+{
+  "source_id": "pvo-value-3218f48141fc55fa",
+  "page": "wiki/sources/pvo-value-3218f48141fc55fa.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/pvo-value.md"
+  ],
+  "concepts": [
+    "concepts/percentage-volume-oscillator.md"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "source_id": "bollinger-oversold-82dc273cc79d9838",
+  "page": "wiki/sources/bollinger-oversold-82dc273cc79d9838.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 36,
+    "ranges": [
+      [
+        1,
+        36
+      ]
+    ]
+  },
+  "entities": [
+    "entities/bollinger-oversold.md"
+  ],
+  "concepts": [
+    "concepts/bollinger-bands.md"
+  ]
+}

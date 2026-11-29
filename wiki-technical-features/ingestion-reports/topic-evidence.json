@@ -1,0 +1,3279 @@
+{
+  "entities": {
+    "entities/accumulation-distribution-line-decreasing.md": {
+      "source_ids": [
+        "accumulation-distribution-line-decreasin-5c5127744fbce53b",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/accumulation-distribution-line-decreasin-5c5127744fbce53b.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/accumulation-distribution-line-increasing.md": {
+      "source_ids": [
+        "accumulation-distribution-line-increasin-2140706fd4e5a8de",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/accumulation-distribution-line-increasin-2140706fd4e5a8de.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/adl-change-5d-normalized.md": {
+      "source_ids": [
+        "adl-change-5d-normalized-3e28b6989553083b",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/adl-change-5d-normalized-3e28b6989553083b.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/adx-change-5d.md": {
+      "source_ids": [
+        "adx-change-5d-8db35eb6c69eb642",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/adx-change-5d-8db35eb6c69eb642.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/adx-strong-trend.md": {
+      "source_ids": [
+        "adx-strong-trend-d8897d6d94da8f0c",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/adx-strong-trend-d8897d6d94da8f0c.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/adx-value.md": {
+      "source_ids": [
+        "adx-value-06f9a3057b3cc4cf",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/adx-value-06f9a3057b3cc4cf.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/adxr-value.md": {
+      "source_ids": [
+        "adxr-value-7310afb71cf27aa1",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/adxr-value-7310afb71cf27aa1.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/aroon-change-position.md": {
+      "source_ids": [
+        "aroon-change-position-93a4d8838b68e3b9",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/aroon-change-position-93a4d8838b68e3b9.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/aroon-down.md": {
+      "source_ids": [
+        "aroon-down-e7840466633da876",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/aroon-down-e7840466633da876.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/aroon-down-trend.md": {
+      "source_ids": [
+        "aroon-down-trend-0dec05c3207ae472",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/aroon-down-trend-0dec05c3207ae472.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/aroon-oscillator.md": {
+      "source_ids": [
+        "aroon-oscillator-7b0a19983f67c0d1",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/aroon-oscillator-7b0a19983f67c0d1.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/aroon-up.md": {
+      "source_ids": [
+        "aroon-up-4ccb9944dd1757d7",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/aroon-up-4ccb9944dd1757d7.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/aroon-up-trend.md": {
+      "source_ids": [
+        "aroon-up-trend-88b10dcb5870cc43",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/aroon-up-trend-88b10dcb5870cc43.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/atr-bearish.md": {
+      "source_ids": [
+        "atr-bearish-c59c0d4562b580f3",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/atr-bearish-c59c0d4562b580f3.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/atr-bullish.md": {
+      "source_ids": [
+        "atr-bullish-54f1aae3daf6babe",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/atr-bullish-54f1aae3daf6babe.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/atr-percent-14d.md": {
+      "source_ids": [
+        "atr-percent-14d-0da91ff67c410918",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/atr-percent-14d-0da91ff67c410918.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/atr-stop-distance-percent.md": {
+      "source_ids": [
+        "atr-stop-distance-percent-5e81f2a973ca9db1",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/atr-stop-distance-percent-5e81f2a973ca9db1.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/bear-power-80-percent-negatives.md": {
+      "source_ids": [
+        "bear-power-80-percent-negatives-ea02438151e0e5ea",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/bear-power-80-percent-negatives-ea02438151e0e5ea.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/bear-power-percent.md": {
+      "source_ids": [
+        "bear-power-percent-df8184ee34c80864",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/bear-power-percent-df8184ee34c80864.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/bear-power-trend.md": {
+      "source_ids": [
+        "bear-power-trend-90757022c08b830a",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/bear-power-trend-90757022c08b830a.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/bollinger-overbought.md": {
+      "source_ids": [
+        "bollinger-overbought-8d21520564770d73",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/bollinger-overbought-8d21520564770d73.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/bollinger-oversold.md": {
+      "source_ids": [
+        "bollinger-oversold-82dc273cc79d9838",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/bollinger-oversold-82dc273cc79d9838.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/bollinger-percent-b.md": {
+      "source_ids": [
+        "bollinger-percent-b-7d9db3ac7a663d4c",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/bollinger-percent-b-7d9db3ac7a663d4c.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/bollinger-width.md": {
+      "source_ids": [
+        "bollinger-width-f29a0668e0656bda",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/bollinger-width-f29a0668e0656bda.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/bull-power-80-percent-positives.md": {
+      "source_ids": [
+        "bull-power-80-percent-positives-7ac31a2a580830e5",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/bull-power-80-percent-positives-7ac31a2a580830e5.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/bull-power-percent.md": {
+      "source_ids": [
+        "bull-power-percent-ef75eafe36ab89a0",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/bull-power-percent-ef75eafe36ab89a0.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/bull-power-up-trend.md": {
+      "source_ids": [
+        "bull-power-up-trend-7ce3628187c9ce86",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/bull-power-up-trend-7ce3628187c9ce86.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/choppiness-index-14d.md": {
+      "source_ids": [
+        "choppiness-index-14d-f89f33098a155758",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/choppiness-index-14d-f89f33098a155758.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/close.md": {
+      "source_ids": [
+        "close-e483231851895bba",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/close-e483231851895bba.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/close-location-value.md": {
+      "source_ids": [
+        "close-location-value-e7f6b49996fe0329",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/close-location-value-e7f6b49996fe0329.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/close-to-ema-10d.md": {
+      "source_ids": [
+        "close-to-ema-10d-32dcecef82584d38",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/close-to-ema-10d-32dcecef82584d38.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/close-to-ema-20d.md": {
+      "source_ids": [
+        "close-to-ema-20d-c227fc99ecbb2b6f",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/close-to-ema-20d-c227fc99ecbb2b6f.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/close-to-ema-50d.md": {
+      "source_ids": [
+        "close-to-ema-50d-22ac2d3cd6ab2883",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/close-to-ema-50d-22ac2d3cd6ab2883.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/close-to-ema-5d.md": {
+      "source_ids": [
+        "close-to-ema-5d-5bfad2385d76e1e3",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/close-to-ema-5d-5bfad2385d76e1e3.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/cmf-change-5d.md": {
+      "source_ids": [
+        "cmf-change-5d-2131fc05097f425b",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/cmf-change-5d-2131fc05097f425b.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/cmf-value.md": {
+      "source_ids": [
+        "cmf-value-f4507f69b72ac157",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/cmf-value-f4507f69b72ac157.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/crossover-cmf.md": {
+      "source_ids": [
+        "crossover-cmf-69b98fb86d48d1d1",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/crossover-cmf-69b98fb86d48d1d1.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/directional-index-spread.md": {
+      "source_ids": [
+        "directional-index-spread-6620e26fa41d240d",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/directional-index-spread-6620e26fa41d240d.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/distance-from-20d-high.md": {
+      "source_ids": [
+        "distance-from-20d-high-a9d00df8a1572229",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/distance-from-20d-high-a9d00df8a1572229.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/distance-from-20d-low.md": {
+      "source_ids": [
+        "distance-from-20d-low-e46a83ab61725463",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/distance-from-20d-low-e46a83ab61725463.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/distance-from-60d-high.md": {
+      "source_ids": [
+        "distance-from-60d-high-fddbebc4f63ea4b5",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/distance-from-60d-high-fddbebc4f63ea4b5.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/distance-from-60d-low.md": {
+      "source_ids": [
+        "distance-from-60d-low-df4f4c9e39c70bee",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/distance-from-60d-low-df4f4c9e39c70bee.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/dollar-volume-ratio-20d.md": {
+      "source_ids": [
+        "dollar-volume-ratio-20d-7d0cc0bf704800f4",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/dollar-volume-ratio-20d-7d0cc0bf704800f4.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/donchian-overbought.md": {
+      "source_ids": [
+        "donchian-overbought-c911c485f9d48106",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/donchian-overbought-c911c485f9d48106.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/donchian-oversold.md": {
+      "source_ids": [
+        "donchian-oversold-8ef99972024a5eb1",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/donchian-oversold-8ef99972024a5eb1.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/donchian-percent-b.md": {
+      "source_ids": [
+        "donchian-percent-b-da7c7e6cf4371517",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/donchian-percent-b-da7c7e6cf4371517.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/donchian-width.md": {
+      "source_ids": [
+        "donchian-width-36acbe5cb5eb4dbf",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/donchian-width-36acbe5cb5eb4dbf.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/ema-10d-to-50d-spread.md": {
+      "source_ids": [
+        "ema-10d-to-50d-spread-b9ee6c1e45699dfe",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/ema-10d-to-50d-spread-b9ee6c1e45699dfe.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/ema-5d-to-20d-spread.md": {
+      "source_ids": [
+        "ema-5d-to-20d-spread-664f6a248deb93e8",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/ema-5d-to-20d-spread-664f6a248deb93e8.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/fisher-change-5d.md": {
+      "source_ids": [
+        "fisher-change-5d-6f2cd504dc92e494",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/fisher-change-5d-6f2cd504dc92e494.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/fisher-down-trend.md": {
+      "source_ids": [
+        "fisher-down-trend-6dee3bedbbed2a07",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/fisher-down-trend-6dee3bedbbed2a07.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/fisher-reversal.md": {
+      "source_ids": [
+        "fisher-reversal-aa0200a1bd94710b",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/fisher-reversal-aa0200a1bd94710b.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/fisher-spread.md": {
+      "source_ids": [
+        "fisher-spread-68fa67422e42a1b9",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/fisher-spread-68fa67422e42a1b9.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/fisher-transform.md": {
+      "source_ids": [
+        "fisher-transform-44035031608bb6fb",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/fisher-transform-44035031608bb6fb.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/fisher-transform-trigger.md": {
+      "source_ids": [
+        "fisher-transform-trigger-a78ad92c576aeeb1",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/fisher-transform-trigger-a78ad92c576aeeb1.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/fisher-up-trend.md": {
+      "source_ids": [
+        "fisher-up-trend-14419d7d90160fcf",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/fisher-up-trend-14419d7d90160fcf.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/foreign-accumulation-day-share-10d.md": {
+      "source_ids": [
+        "foreign-accumulation-day-share-10d-93a92c2ebcb9b948",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/foreign-accumulation-day-share-10d-93a92c2ebcb9b948.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/foreign-accumulation-day-share-20d.md": {
+      "source_ids": [
+        "foreign-accumulation-day-share-20d-101c071ac5b98568",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/foreign-accumulation-day-share-20d-101c071ac5b98568.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/foreign-accumulation-day-share-5d.md": {
+      "source_ids": [
+        "foreign-accumulation-day-share-5d-3b120f55e2538033",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/foreign-accumulation-day-share-5d-3b120f55e2538033.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/foreign-accumulation-day-share-60d.md": {
+      "source_ids": [
+        "foreign-accumulation-day-share-60d-cb5d5e54cdc6a3e1",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/foreign-accumulation-day-share-60d-cb5d5e54cdc6a3e1.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/foreign-buy-share-10d.md": {
+      "source_ids": [
+        "foreign-buy-share-10d-3d03593863278320",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/foreign-buy-share-10d-3d03593863278320.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/foreign-buy-share-1d.md": {
+      "source_ids": [
+        "foreign-buy-share-1d-6997ff7d950b627a",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/foreign-buy-share-1d-6997ff7d950b627a.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/foreign-buy-share-20d.md": {
+      "source_ids": [
+        "foreign-buy-share-20d-b164e562c66cb34c",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/foreign-buy-share-20d-b164e562c66cb34c.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/foreign-buy-share-5d.md": {
+      "source_ids": [
+        "foreign-buy-share-5d-ba38cd83b3085239",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/foreign-buy-share-5d-ba38cd83b3085239.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/foreign-buy-share-60d.md": {
+      "source_ids": [
+        "foreign-buy-share-60d-5dcfec9ed3c09e25",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/foreign-buy-share-60d-5dcfec9ed3c09e25.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/foreign-flow-price-divergence-20d.md": {
+      "source_ids": [
+        "foreign-flow-price-divergence-20d-e761953c489c1777",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/foreign-flow-price-divergence-20d-e761953c489c1777.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/foreign-flow-price-divergence-60d.md": {
+      "source_ids": [
+        "foreign-flow-price-divergence-60d-abaadf8afa4566ff",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/foreign-flow-price-divergence-60d-abaadf8afa4566ff.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/foreign-flow-return-correlation-20d.md": {
+      "source_ids": [
+        "foreign-flow-return-correlation-20d-c92bd2740212a53d",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/foreign-flow-return-correlation-20d-c92bd2740212a53d.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/foreign-flow-return-correlation-60d.md": {
+      "source_ids": [
+        "foreign-flow-return-correlation-60d-33e69ccff4d15241",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/foreign-flow-return-correlation-60d-33e69ccff4d15241.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/foreign-net-flow-signed-log.md": {
+      "source_ids": [
+        "foreign-net-flow-signed-log-1cfe36be9ec80d51",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/foreign-net-flow-signed-log-1cfe36be9ec80d51.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/foreign-net-flow-zscore-10d.md": {
+      "source_ids": [
+        "foreign-net-flow-zscore-10d-f90991fc97bd29e7",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/foreign-net-flow-zscore-10d-f90991fc97bd29e7.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/foreign-net-flow-zscore-20d.md": {
+      "source_ids": [
+        "foreign-net-flow-zscore-20d-9a51e2c15ad5ed22",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/foreign-net-flow-zscore-20d-9a51e2c15ad5ed22.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/foreign-net-flow-zscore-5d.md": {
+      "source_ids": [
+        "foreign-net-flow-zscore-5d-e60c0f501cdbd0eb",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/foreign-net-flow-zscore-5d-e60c0f501cdbd0eb.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/foreign-net-flow-zscore-60d.md": {
+      "source_ids": [
+        "foreign-net-flow-zscore-60d-01387f5210689cd8",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/foreign-net-flow-zscore-60d-01387f5210689cd8.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/foreign-net-intensity-10d.md": {
+      "source_ids": [
+        "foreign-net-intensity-10d-2b818723d59fcb43",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/foreign-net-intensity-10d-2b818723d59fcb43.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/foreign-net-intensity-1d.md": {
+      "source_ids": [
+        "foreign-net-intensity-1d-359f41a12b3684b9",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/foreign-net-intensity-1d-359f41a12b3684b9.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/foreign-net-intensity-20d.md": {
+      "source_ids": [
+        "foreign-net-intensity-20d-f6b68c8248d98872",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/foreign-net-intensity-20d-f6b68c8248d98872.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/foreign-net-intensity-5d.md": {
+      "source_ids": [
+        "foreign-net-intensity-5d-172f9ee38a2c137f",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/foreign-net-intensity-5d-172f9ee38a2c137f.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/foreign-net-intensity-60d.md": {
+      "source_ids": [
+        "foreign-net-intensity-60d-95ed27ee19be0151",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/foreign-net-intensity-60d-95ed27ee19be0151.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/foreign-net-intensity-acceleration-5d.md": {
+      "source_ids": [
+        "foreign-net-intensity-acceleration-5d-e2945e87cc935992",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/foreign-net-intensity-acceleration-5d-e2945e87cc935992.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/foreign-net-intensity-ema-5d-minus-20d.md": {
+      "source_ids": [
+        "foreign-net-intensity-ema-5d-minus-20d-a40a4835f957977b",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/foreign-net-intensity-ema-5d-minus-20d-a40a4835f957977b.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/foreign-net-value-intensity-10d.md": {
+      "source_ids": [
+        "foreign-net-value-intensity-10d-f74accb807f7c530",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/foreign-net-value-intensity-10d-f74accb807f7c530.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/foreign-net-value-intensity-20d.md": {
+      "source_ids": [
+        "foreign-net-value-intensity-20d-9ca97cbcb9689628",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/foreign-net-value-intensity-20d-9ca97cbcb9689628.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/foreign-net-value-intensity-5d.md": {
+      "source_ids": [
+        "foreign-net-value-intensity-5d-bc1d1020b7953ddb",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/foreign-net-value-intensity-5d-bc1d1020b7953ddb.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/foreign-net-value-intensity-60d.md": {
+      "source_ids": [
+        "foreign-net-value-intensity-60d-ab60144eb2b96daa",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/foreign-net-value-intensity-60d-ab60144eb2b96daa.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/foreign-participation-10d.md": {
+      "source_ids": [
+        "foreign-participation-10d-9e6700cd4cc75440",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/foreign-participation-10d-9e6700cd4cc75440.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/foreign-participation-1d.md": {
+      "source_ids": [
+        "foreign-participation-1d-4be87d5fb32639d8",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/foreign-participation-1d-4be87d5fb32639d8.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/foreign-participation-20d.md": {
+      "source_ids": [
+        "foreign-participation-20d-88b63e41f67941ce",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/foreign-participation-20d-88b63e41f67941ce.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/foreign-participation-5d.md": {
+      "source_ids": [
+        "foreign-participation-5d-9a60304e21826089",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/foreign-participation-5d-9a60304e21826089.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/foreign-participation-60d.md": {
+      "source_ids": [
+        "foreign-participation-60d-5009075ad5e33bdb",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/foreign-participation-60d-5009075ad5e33bdb.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/foreign-sell-share-10d.md": {
+      "source_ids": [
+        "foreign-sell-share-10d-9b9d11aafaa00076",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/foreign-sell-share-10d-9b9d11aafaa00076.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/foreign-sell-share-1d.md": {
+      "source_ids": [
+        "foreign-sell-share-1d-9b38835e8a5c8799",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/foreign-sell-share-1d-9b38835e8a5c8799.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/foreign-sell-share-20d.md": {
+      "source_ids": [
+        "foreign-sell-share-20d-f7e25b3fdafd874a",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/foreign-sell-share-20d-f7e25b3fdafd874a.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/foreign-sell-share-5d.md": {
+      "source_ids": [
+        "foreign-sell-share-5d-3785a4a2cbe16587",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/foreign-sell-share-5d-3785a4a2cbe16587.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/foreign-sell-share-60d.md": {
+      "source_ids": [
+        "foreign-sell-share-60d-d98263506fbdfa45",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/foreign-sell-share-60d-d98263506fbdfa45.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/high.md": {
+      "source_ids": [
+        "high-231f27b5cecee57f",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/high-231f27b5cecee57f.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/high-low-range-percent.md": {
+      "source_ids": [
+        "high-low-range-percent-29f68b32f1bf28b2",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/high-low-range-percent-29f68b32f1bf28b2.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/hurst-exponent-100d.md": {
+      "source_ids": [
+        "hurst-exponent-100d-6f5762ed3ebfcd26",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/hurst-exponent-100d-6f5762ed3ebfcd26.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/intraday-return-percent.md": {
+      "source_ids": [
+        "intraday-return-percent-edb4a51db484843f",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/intraday-return-percent-edb4a51db484843f.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/keltner-overbought.md": {
+      "source_ids": [
+        "keltner-overbought-865e14d5775f9db9",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/keltner-overbought-865e14d5775f9db9.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/keltner-oversold.md": {
+      "source_ids": [
+        "keltner-oversold-664ff7487bbe20ac",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/keltner-oversold-664ff7487bbe20ac.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/keltner-percent-b.md": {
+      "source_ids": [
+        "keltner-percent-b-8078b869e557a5c0",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/keltner-percent-b-8078b869e557a5c0.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/keltner-width.md": {
+      "source_ids": [
+        "keltner-width-a428a53794cb52b8",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/keltner-width-a428a53794cb52b8.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/log-return-10d.md": {
+      "source_ids": [
+        "log-return-10d-c6b6d87cc767ee37",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/log-return-10d-c6b6d87cc767ee37.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/log-return-1d.md": {
+      "source_ids": [
+        "log-return-1d-7cb66530802f3b1c",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/log-return-1d-7cb66530802f3b1c.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/log-return-20d.md": {
+      "source_ids": [
+        "log-return-20d-cfab14a1a03cc63a",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/log-return-20d-cfab14a1a03cc63a.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/log-return-3d.md": {
+      "source_ids": [
+        "log-return-3d-eea0b7c9744947a3",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/log-return-3d-eea0b7c9744947a3.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/log-return-5d.md": {
+      "source_ids": [
+        "log-return-5d-f1f7413a7912a5c7",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/log-return-5d-f1f7413a7912a5c7.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/low.md": {
+      "source_ids": [
+        "low-a87335acda17fa6a",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/low-a87335acda17fa6a.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/macd-histogram-change-5d.md": {
+      "source_ids": [
+        "macd-histogram-change-5d-654cece602253071",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/macd-histogram-change-5d-654cece602253071.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/macd-histogram-percent.md": {
+      "source_ids": [
+        "macd-histogram-percent-39ea3f7efbbdf7fe",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/macd-histogram-percent-39ea3f7efbbdf7fe.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/macd-near-0.md": {
+      "source_ids": [
+        "macd-near-0-8ace6cd29f42335d",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/macd-near-0-8ace6cd29f42335d.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/macd-non-near-0-negative.md": {
+      "source_ids": [
+        "macd-non-near-0-negative-946008fa57c20050",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/macd-non-near-0-negative-946008fa57c20050.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/macd-non-near-0-positive.md": {
+      "source_ids": [
+        "macd-non-near-0-positive-d08a84604e27101c",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/macd-non-near-0-positive-d08a84604e27101c.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/macd-percent.md": {
+      "source_ids": [
+        "macd-percent-b68c9557a599c629",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/macd-percent-b68c9557a599c629.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/macd-signal-percent.md": {
+      "source_ids": [
+        "macd-signal-percent-b638939e3673f84a",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/macd-signal-percent-b638939e3673f84a.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/mfi-decreasing.md": {
+      "source_ids": [
+        "mfi-decreasing-1f7e6381508de511",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/mfi-decreasing-1f7e6381508de511.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/mfi-increasing.md": {
+      "source_ids": [
+        "mfi-increasing-181ca7133ba4a94c",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/mfi-increasing-181ca7133ba4a94c.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/mfi-overbought.md": {
+      "source_ids": [
+        "mfi-overbought-8bac9302a7853946",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/mfi-overbought-8bac9302a7853946.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/mfi-oversold.md": {
+      "source_ids": [
+        "mfi-oversold-f09196647b054737",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/mfi-oversold-f09196647b054737.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/mfi-value.md": {
+      "source_ids": [
+        "mfi-value-94604e5c071d7d82",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/mfi-value-94604e5c071d7d82.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/minus-directional-index.md": {
+      "source_ids": [
+        "minus-directional-index-82706556d4294784",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/minus-directional-index-82706556d4294784.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/negative-cmf.md": {
+      "source_ids": [
+        "negative-cmf-ae994bd036056b8b",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/negative-cmf-ae994bd036056b8b.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/non-regular-average-trade-value-1d.md": {
+      "source_ids": [
+        "non-regular-average-trade-value-1d-5599ec6f8de0875a",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/non-regular-average-trade-value-1d-5599ec6f8de0875a.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/non-regular-average-trade-volume-1d.md": {
+      "source_ids": [
+        "non-regular-average-trade-volume-1d-57e6074be655715b",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/non-regular-average-trade-volume-1d-57e6074be655715b.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/non-regular-block-activity.md": {
+      "source_ids": [
+        "non-regular-block-activity-57e526a26a8ccac2",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/non-regular-block-activity-57e526a26a8ccac2.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/non-regular-frequency-zscore-20d.md": {
+      "source_ids": [
+        "non-regular-frequency-zscore-20d-2b89bf0af2b79fe8",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/non-regular-frequency-zscore-20d-2b89bf0af2b79fe8.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/non-regular-frequency-zscore-5d.md": {
+      "source_ids": [
+        "non-regular-frequency-zscore-5d-bb48d97897ce6d04",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/non-regular-frequency-zscore-5d-bb48d97897ce6d04.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/non-regular-frequency-zscore-60d.md": {
+      "source_ids": [
+        "non-regular-frequency-zscore-60d-b4def86e60e8c3a5",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/non-regular-frequency-zscore-60d-b4def86e60e8c3a5.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/non-regular-value-share-1d.md": {
+      "source_ids": [
+        "non-regular-value-share-1d-631d22ce29fc4c86",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/non-regular-value-share-1d-631d22ce29fc4c86.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/non-regular-value-share-20d.md": {
+      "source_ids": [
+        "non-regular-value-share-20d-36645b4fc3ef4a2f",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/non-regular-value-share-20d-36645b4fc3ef4a2f.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/non-regular-value-share-5d.md": {
+      "source_ids": [
+        "non-regular-value-share-5d-7ddd36cef97a5170",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/non-regular-value-share-5d-7ddd36cef97a5170.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/non-regular-value-share-60d.md": {
+      "source_ids": [
+        "non-regular-value-share-60d-bc4e28f114ae5c0f",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/non-regular-value-share-60d-bc4e28f114ae5c0f.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/non-regular-value-zscore-20d.md": {
+      "source_ids": [
+        "non-regular-value-zscore-20d-afbacbe5e9df7dec",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/non-regular-value-zscore-20d-afbacbe5e9df7dec.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/non-regular-value-zscore-5d.md": {
+      "source_ids": [
+        "non-regular-value-zscore-5d-357e892d191456e8",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/non-regular-value-zscore-5d-357e892d191456e8.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/non-regular-value-zscore-60d.md": {
+      "source_ids": [
+        "non-regular-value-zscore-60d-ed309b2a54bf3e4b",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/non-regular-value-zscore-60d-ed309b2a54bf3e4b.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/non-regular-volume-share-1d.md": {
+      "source_ids": [
+        "non-regular-volume-share-1d-ea63f354adf3aa64",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/non-regular-volume-share-1d-ea63f354adf3aa64.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/non-regular-volume-share-20d.md": {
+      "source_ids": [
+        "non-regular-volume-share-20d-43f60a56df7a7d9d",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/non-regular-volume-share-20d-43f60a56df7a7d9d.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/non-regular-volume-share-5d.md": {
+      "source_ids": [
+        "non-regular-volume-share-5d-7212883ab536c99f",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/non-regular-volume-share-5d-7212883ab536c99f.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/non-regular-volume-share-60d.md": {
+      "source_ids": [
+        "non-regular-volume-share-60d-5e7237ec0eb504d8",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/non-regular-volume-share-60d-5e7237ec0eb504d8.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/non-regular-volume-zscore-20d.md": {
+      "source_ids": [
+        "non-regular-volume-zscore-20d-064134bd57176dd3",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/non-regular-volume-zscore-20d-064134bd57176dd3.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/non-regular-volume-zscore-5d.md": {
+      "source_ids": [
+        "non-regular-volume-zscore-5d-5d392c76cc8d22dc",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/non-regular-volume-zscore-5d-5d392c76cc8d22dc.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/non-regular-volume-zscore-60d.md": {
+      "source_ids": [
+        "non-regular-volume-zscore-60d-9a5928b40a4b7721",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/non-regular-volume-zscore-60d-9a5928b40a4b7721.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/obv-change-5d-normalized.md": {
+      "source_ids": [
+        "obv-change-5d-normalized-346855859db0b4ed",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/obv-change-5d-normalized-346855859db0b4ed.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/obv-to-ma20-ratio.md": {
+      "source_ids": [
+        "obv-to-ma20-ratio-c2d23566c19a630d",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/obv-to-ma20-ratio-c2d23566c19a630d.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/on-balance-volume-decreasing.md": {
+      "source_ids": [
+        "on-balance-volume-decreasing-c4840f6fa222e994",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/on-balance-volume-decreasing-c4840f6fa222e994.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/on-balance-volume-increasing.md": {
+      "source_ids": [
+        "on-balance-volume-increasing-819bc7853f9f5b54",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/on-balance-volume-increasing-819bc7853f9f5b54.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/open.md": {
+      "source_ids": [
+        "open-a584b301792805ee",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/open-a584b301792805ee.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/open-gap-percent.md": {
+      "source_ids": [
+        "open-gap-percent-a147bacdde4bfc87",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/open-gap-percent-a147bacdde4bfc87.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/plus-directional-index.md": {
+      "source_ids": [
+        "plus-directional-index-246752faebab2719",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/plus-directional-index-246752faebab2719.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/positive-cmf.md": {
+      "source_ids": [
+        "positive-cmf-f25d9bc4a51c3fda",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/positive-cmf-f25d9bc4a51c3fda.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/positive-direction.md": {
+      "source_ids": [
+        "positive-direction-0bcec9338ebe2ab8",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/positive-direction-0bcec9338ebe2ab8.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/price-momentum-10d.md": {
+      "source_ids": [
+        "price-momentum-10d-e310f00de7c4c61d",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/price-momentum-10d-e310f00de7c4c61d.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/price-momentum-20d.md": {
+      "source_ids": [
+        "price-momentum-20d-b6b17bf6b6b033cc",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/price-momentum-20d-b6b17bf6b6b033cc.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/price-momentum-5d.md": {
+      "source_ids": [
+        "price-momentum-5d-9b4c376776d12300",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/price-momentum-5d-9b4c376776d12300.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/price-volume-divergence-20d.md": {
+      "source_ids": [
+        "price-volume-divergence-20d-479884a35beae7b4",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/price-volume-divergence-20d-479884a35beae7b4.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/price-zscore-20d.md": {
+      "source_ids": [
+        "price-zscore-20d-faf375113dd47eaa",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/price-zscore-20d-faf375113dd47eaa.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/price-zscore-60d.md": {
+      "source_ids": [
+        "price-zscore-60d-69ae0b0af292341e",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/price-zscore-60d-69ae0b0af292341e.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/pvo-histogram.md": {
+      "source_ids": [
+        "pvo-histogram-7594ad0970594dd1",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/pvo-histogram-7594ad0970594dd1.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/pvo-histogram-change-5d.md": {
+      "source_ids": [
+        "pvo-histogram-change-5d-cdec47ce27012f46",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/pvo-histogram-change-5d-cdec47ce27012f46.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/pvo-positive.md": {
+      "source_ids": [
+        "pvo-positive-9b2ee89577247318",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/pvo-positive-9b2ee89577247318.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/pvo-signal.md": {
+      "source_ids": [
+        "pvo-signal-9372441fd37d5d93",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/pvo-signal-9372441fd37d5d93.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/pvo-value.md": {
+      "source_ids": [
+        "pvo-value-3218f48141fc55fa",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/pvo-value-3218f48141fc55fa.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/realized-volatility-20d.md": {
+      "source_ids": [
+        "realized-volatility-20d-303d7bd207d7f544",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/realized-volatility-20d-303d7bd207d7f544.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/realized-volatility-5d.md": {
+      "source_ids": [
+        "realized-volatility-5d-26fa6fb2eae45a35",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/realized-volatility-5d-26fa6fb2eae45a35.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/realized-volatility-60d.md": {
+      "source_ids": [
+        "realized-volatility-60d-a3a0424c807130a7",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/realized-volatility-60d-a3a0424c807130a7.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/regime-choppy.md": {
+      "source_ids": [
+        "regime-choppy-05978126988f735d",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/regime-choppy-05978126988f735d.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/regime-mean-reverting.md": {
+      "source_ids": [
+        "regime-mean-reverting-8fba8ed0d687df08",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/regime-mean-reverting-8fba8ed0d687df08.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/regime-persistent.md": {
+      "source_ids": [
+        "regime-persistent-fb1b575803eec72c",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/regime-persistent-fb1b575803eec72c.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/regime-trending.md": {
+      "source_ids": [
+        "regime-trending-0a88e7c9fa2f1051",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/regime-trending-0a88e7c9fa2f1051.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/return-volume-correlation-20d.md": {
+      "source_ids": [
+        "return-volume-correlation-20d-8d61638a384656e3",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/return-volume-correlation-20d-8d61638a384656e3.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/return-volume-correlation-60d.md": {
+      "source_ids": [
+        "return-volume-correlation-60d-901b1cfd2fd2789b",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/return-volume-correlation-60d-901b1cfd2fd2789b.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/rsi-21.md": {
+      "source_ids": [
+        "rsi-21-f6f96a800d686c10",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/rsi-21-f6f96a800d686c10.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/rsi-7.md": {
+      "source_ids": [
+        "rsi-7-dc7904ff6c6c8a86",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/rsi-7-dc7904ff6c6c8a86.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/rsi-7-minus-21.md": {
+      "source_ids": [
+        "rsi-7-minus-21-363844a4f10d7903",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/rsi-7-minus-21-363844a4f10d7903.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/rsi-down-trend.md": {
+      "source_ids": [
+        "rsi-down-trend-743eb4b75b660dfd",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/rsi-down-trend-743eb4b75b660dfd.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/rsi-rate-of-change-10.md": {
+      "source_ids": [
+        "rsi-rate-of-change-10-144a726ca5c253d9",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/rsi-rate-of-change-10-144a726ca5c253d9.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/rsi-rate-of-change-5.md": {
+      "source_ids": [
+        "rsi-rate-of-change-5-f3fdb873e1cd222f",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/rsi-rate-of-change-5-f3fdb873e1cd222f.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/rsi-up-trend.md": {
+      "source_ids": [
+        "rsi-up-trend-a1c5a089b82836de",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/rsi-up-trend-a1c5a089b82836de.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/rsi-value.md": {
+      "source_ids": [
+        "rsi-value-2cdbd18637f678d7",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/rsi-value-2cdbd18637f678d7.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/stochastic-d-value.md": {
+      "source_ids": [
+        "stochastic-d-value-080a661cb5c062ba",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/stochastic-d-value-080a661cb5c062ba.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/stochastic-j.md": {
+      "source_ids": [
+        "stochastic-j-c99d993aadb77fc5",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/stochastic-j-c99d993aadb77fc5.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/stochastic-k-minus-d.md": {
+      "source_ids": [
+        "stochastic-k-minus-d-762eab66ba7774c3",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/stochastic-k-minus-d-762eab66ba7774c3.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/stochastic-k-value.md": {
+      "source_ids": [
+        "stochastic-k-value-20500022c94f93e0",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/stochastic-k-value-20500022c94f93e0.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/stochastic-oscillator-overbought.md": {
+      "source_ids": [
+        "stochastic-oscillator-overbought-d0700d666a955c4a",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/stochastic-oscillator-overbought-d0700d666a955c4a.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/stochastic-oscillator-oversold.md": {
+      "source_ids": [
+        "stochastic-oscillator-oversold-9df7f8314c55b15d",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/stochastic-oscillator-oversold-9df7f8314c55b15d.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/strong-negative-cmf.md": {
+      "source_ids": [
+        "strong-negative-cmf-820ea1ac31098c90",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/strong-negative-cmf-820ea1ac31098c90.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/strong-positive-cmf.md": {
+      "source_ids": [
+        "strong-positive-cmf-527cb72a2f6a1a31",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/strong-positive-cmf-527cb72a2f6a1a31.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/supertrend-bearish.md": {
+      "source_ids": [
+        "supertrend-bearish-baa1cce2ca460769",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/supertrend-bearish-baa1cce2ca460769.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/supertrend-bullish.md": {
+      "source_ids": [
+        "supertrend-bullish-2ac1878bb5db2dfe",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/supertrend-bullish-2ac1878bb5db2dfe.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/supertrend-change.md": {
+      "source_ids": [
+        "supertrend-change-65124dcb95db1c11",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/supertrend-change-65124dcb95db1c11.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/up-volume-share-20d.md": {
+      "source_ids": [
+        "technical-feature-catalog-v1-1d2320657b931c88",
+        "up-volume-share-20d-fc89bd6456b20391"
+      ],
+      "source_pages": [
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md",
+        "wiki/sources/up-volume-share-20d-fc89bd6456b20391.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/volatility-20d-to-60d-ratio.md": {
+      "source_ids": [
+        "technical-feature-catalog-v1-1d2320657b931c88",
+        "volatility-20d-to-60d-ratio-f3d971a087721d87"
+      ],
+      "source_pages": [
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md",
+        "wiki/sources/volatility-20d-to-60d-ratio-f3d971a087721d87.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/volatility-5d-to-20d-ratio.md": {
+      "source_ids": [
+        "technical-feature-catalog-v1-1d2320657b931c88",
+        "volatility-5d-to-20d-ratio-6a052590cd36c1f0"
+      ],
+      "source_pages": [
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md",
+        "wiki/sources/volatility-5d-to-20d-ratio-6a052590cd36c1f0.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/volume-change-1d.md": {
+      "source_ids": [
+        "technical-feature-catalog-v1-1d2320657b931c88",
+        "volume-change-1d-698355a5148f6480"
+      ],
+      "source_pages": [
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md",
+        "wiki/sources/volume-change-1d-698355a5148f6480.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/volume-change-5d.md": {
+      "source_ids": [
+        "technical-feature-catalog-v1-1d2320657b931c88",
+        "volume-change-5d-3bff3ce5f26118c6"
+      ],
+      "source_pages": [
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md",
+        "wiki/sources/volume-change-5d-3bff3ce5f26118c6.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/volume-ratio-20d.md": {
+      "source_ids": [
+        "technical-feature-catalog-v1-1d2320657b931c88",
+        "volume-ratio-20d-942e0d7ead3779d9"
+      ],
+      "source_pages": [
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md",
+        "wiki/sources/volume-ratio-20d-942e0d7ead3779d9.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/volume-zscore-20d.md": {
+      "source_ids": [
+        "technical-feature-catalog-v1-1d2320657b931c88",
+        "volume-zscore-20d-e673609330670838"
+      ],
+      "source_pages": [
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md",
+        "wiki/sources/volume-zscore-20d-e673609330670838.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/volume-zscore-60d.md": {
+      "source_ids": [
+        "technical-feature-catalog-v1-1d2320657b931c88",
+        "volume-zscore-60d-ce10f581504fc905"
+      ],
+      "source_pages": [
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md",
+        "wiki/sources/volume-zscore-60d-ce10f581504fc905.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/volume.md": {
+      "source_ids": [
+        "technical-feature-catalog-v1-1d2320657b931c88",
+        "volume-2680fdb2783b68cc"
+      ],
+      "source_pages": [
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md",
+        "wiki/sources/volume-2680fdb2783b68cc.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/vortex-negative.md": {
+      "source_ids": [
+        "technical-feature-catalog-v1-1d2320657b931c88",
+        "vortex-negative-4ef3c1aeddbd5a85"
+      ],
+      "source_pages": [
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md",
+        "wiki/sources/vortex-negative-4ef3c1aeddbd5a85.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/vortex-positive-direction.md": {
+      "source_ids": [
+        "technical-feature-catalog-v1-1d2320657b931c88",
+        "vortex-positive-direction-60da1c252352935d"
+      ],
+      "source_pages": [
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md",
+        "wiki/sources/vortex-positive-direction-60da1c252352935d.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/vortex-positive.md": {
+      "source_ids": [
+        "technical-feature-catalog-v1-1d2320657b931c88",
+        "vortex-positive-01bfca5c30b71844"
+      ],
+      "source_pages": [
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md",
+        "wiki/sources/vortex-positive-01bfca5c30b71844.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/vortex-spread.md": {
+      "source_ids": [
+        "technical-feature-catalog-v1-1d2320657b931c88",
+        "vortex-spread-72574ea13902d126"
+      ],
+      "source_pages": [
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md",
+        "wiki/sources/vortex-spread-72574ea13902d126.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/width-bollinger-decreasing.md": {
+      "source_ids": [
+        "technical-feature-catalog-v1-1d2320657b931c88",
+        "width-bollinger-decreasing-8fc63c176c5d98f9"
+      ],
+      "source_pages": [
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md",
+        "wiki/sources/width-bollinger-decreasing-8fc63c176c5d98f9.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/width-bollinger-increasing.md": {
+      "source_ids": [
+        "technical-feature-catalog-v1-1d2320657b931c88",
+        "width-bollinger-increasing-ad18e7ade61314be"
+      ],
+      "source_pages": [
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md",
+        "wiki/sources/width-bollinger-increasing-ad18e7ade61314be.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/width-donchian-decreasing.md": {
+      "source_ids": [
+        "technical-feature-catalog-v1-1d2320657b931c88",
+        "width-donchian-decreasing-24bca532102dbe21"
+      ],
+      "source_pages": [
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md",
+        "wiki/sources/width-donchian-decreasing-24bca532102dbe21.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/width-donchian-increasing.md": {
+      "source_ids": [
+        "technical-feature-catalog-v1-1d2320657b931c88",
+        "width-donchian-increasing-73b58236af259c34"
+      ],
+      "source_pages": [
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md",
+        "wiki/sources/width-donchian-increasing-73b58236af259c34.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/width-keltner-decreasing.md": {
+      "source_ids": [
+        "technical-feature-catalog-v1-1d2320657b931c88",
+        "width-keltner-decreasing-f2aa406bdd08574c"
+      ],
+      "source_pages": [
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md",
+        "wiki/sources/width-keltner-decreasing-f2aa406bdd08574c.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "entities/width-keltner-increasing.md": {
+      "source_ids": [
+        "technical-feature-catalog-v1-1d2320657b931c88",
+        "width-keltner-increasing-6aa69f914e635d11"
+      ],
+      "source_pages": [
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md",
+        "wiki/sources/width-keltner-increasing-6aa69f914e635d11.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    }
+  },
+  "concepts": {
+    "concepts/accumulation-distribution-line.md": {
+      "source_ids": [
+        "accumulation-distribution-line-decreasin-5c5127744fbce53b",
+        "accumulation-distribution-line-increasin-2140706fd4e5a8de",
+        "adl-change-5d-normalized-3e28b6989553083b",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/accumulation-distribution-line-decreasin-5c5127744fbce53b.md",
+        "wiki/sources/accumulation-distribution-line-increasin-2140706fd4e5a8de.md",
+        "wiki/sources/adl-change-5d-normalized-3e28b6989553083b.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 4,
+      "qualifies": true
+    },
+    "concepts/directional-movement-and-adx.md": {
+      "source_ids": [
+        "adx-change-5d-8db35eb6c69eb642",
+        "adx-strong-trend-d8897d6d94da8f0c",
+        "adx-value-06f9a3057b3cc4cf",
+        "adxr-value-7310afb71cf27aa1",
+        "directional-index-spread-6620e26fa41d240d",
+        "minus-directional-index-82706556d4294784",
+        "plus-directional-index-246752faebab2719",
+        "positive-direction-0bcec9338ebe2ab8",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/adx-change-5d-8db35eb6c69eb642.md",
+        "wiki/sources/adx-strong-trend-d8897d6d94da8f0c.md",
+        "wiki/sources/adx-value-06f9a3057b3cc4cf.md",
+        "wiki/sources/adxr-value-7310afb71cf27aa1.md",
+        "wiki/sources/directional-index-spread-6620e26fa41d240d.md",
+        "wiki/sources/minus-directional-index-82706556d4294784.md",
+        "wiki/sources/plus-directional-index-246752faebab2719.md",
+        "wiki/sources/positive-direction-0bcec9338ebe2ab8.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 9,
+      "qualifies": true
+    },
+    "concepts/aroon.md": {
+      "source_ids": [
+        "aroon-change-position-93a4d8838b68e3b9",
+        "aroon-down-e7840466633da876",
+        "aroon-down-trend-0dec05c3207ae472",
+        "aroon-oscillator-7b0a19983f67c0d1",
+        "aroon-up-4ccb9944dd1757d7",
+        "aroon-up-trend-88b10dcb5870cc43",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/aroon-change-position-93a4d8838b68e3b9.md",
+        "wiki/sources/aroon-down-e7840466633da876.md",
+        "wiki/sources/aroon-down-trend-0dec05c3207ae472.md",
+        "wiki/sources/aroon-oscillator-7b0a19983f67c0d1.md",
+        "wiki/sources/aroon-up-4ccb9944dd1757d7.md",
+        "wiki/sources/aroon-up-trend-88b10dcb5870cc43.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 7,
+      "qualifies": true
+    },
+    "concepts/atr-trailing-stop.md": {
+      "source_ids": [
+        "atr-bearish-c59c0d4562b580f3",
+        "atr-bullish-54f1aae3daf6babe",
+        "atr-stop-distance-percent-5e81f2a973ca9db1",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/atr-bearish-c59c0d4562b580f3.md",
+        "wiki/sources/atr-bullish-54f1aae3daf6babe.md",
+        "wiki/sources/atr-stop-distance-percent-5e81f2a973ca9db1.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 4,
+      "qualifies": true
+    },
+    "concepts/volatility.md": {
+      "source_ids": [
+        "atr-percent-14d-0da91ff67c410918",
+        "realized-volatility-20d-303d7bd207d7f544",
+        "realized-volatility-5d-26fa6fb2eae45a35",
+        "realized-volatility-60d-a3a0424c807130a7",
+        "technical-feature-catalog-v1-1d2320657b931c88",
+        "volatility-20d-to-60d-ratio-f3d971a087721d87",
+        "volatility-5d-to-20d-ratio-6a052590cd36c1f0"
+      ],
+      "source_pages": [
+        "wiki/sources/atr-percent-14d-0da91ff67c410918.md",
+        "wiki/sources/realized-volatility-20d-303d7bd207d7f544.md",
+        "wiki/sources/realized-volatility-5d-26fa6fb2eae45a35.md",
+        "wiki/sources/realized-volatility-60d-a3a0424c807130a7.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md",
+        "wiki/sources/volatility-20d-to-60d-ratio-f3d971a087721d87.md",
+        "wiki/sources/volatility-5d-to-20d-ratio-6a052590cd36c1f0.md"
+      ],
+      "count": 7,
+      "qualifies": true
+    },
+    "concepts/elder-ray-bull-and-bear-power.md": {
+      "source_ids": [
+        "bear-power-80-percent-negatives-ea02438151e0e5ea",
+        "bear-power-percent-df8184ee34c80864",
+        "bear-power-trend-90757022c08b830a",
+        "bull-power-80-percent-positives-7ac31a2a580830e5",
+        "bull-power-percent-ef75eafe36ab89a0",
+        "bull-power-up-trend-7ce3628187c9ce86",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/bear-power-80-percent-negatives-ea02438151e0e5ea.md",
+        "wiki/sources/bear-power-percent-df8184ee34c80864.md",
+        "wiki/sources/bear-power-trend-90757022c08b830a.md",
+        "wiki/sources/bull-power-80-percent-positives-7ac31a2a580830e5.md",
+        "wiki/sources/bull-power-percent-ef75eafe36ab89a0.md",
+        "wiki/sources/bull-power-up-trend-7ce3628187c9ce86.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 7,
+      "qualifies": true
+    },
+    "concepts/bollinger-bands.md": {
+      "source_ids": [
+        "bollinger-overbought-8d21520564770d73",
+        "bollinger-oversold-82dc273cc79d9838",
+        "bollinger-percent-b-7d9db3ac7a663d4c",
+        "bollinger-width-f29a0668e0656bda",
+        "technical-feature-catalog-v1-1d2320657b931c88",
+        "width-bollinger-decreasing-8fc63c176c5d98f9",
+        "width-bollinger-increasing-ad18e7ade61314be"
+      ],
+      "source_pages": [
+        "wiki/sources/bollinger-overbought-8d21520564770d73.md",
+        "wiki/sources/bollinger-oversold-82dc273cc79d9838.md",
+        "wiki/sources/bollinger-percent-b-7d9db3ac7a663d4c.md",
+        "wiki/sources/bollinger-width-f29a0668e0656bda.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md",
+        "wiki/sources/width-bollinger-decreasing-8fc63c176c5d98f9.md",
+        "wiki/sources/width-bollinger-increasing-ad18e7ade61314be.md"
+      ],
+      "count": 7,
+      "qualifies": true
+    },
+    "concepts/market-regime.md": {
+      "source_ids": [
+        "choppiness-index-14d-f89f33098a155758",
+        "hurst-exponent-100d-6f5762ed3ebfcd26",
+        "regime-choppy-05978126988f735d",
+        "regime-mean-reverting-8fba8ed0d687df08",
+        "regime-persistent-fb1b575803eec72c",
+        "regime-trending-0a88e7c9fa2f1051",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/choppiness-index-14d-f89f33098a155758.md",
+        "wiki/sources/hurst-exponent-100d-6f5762ed3ebfcd26.md",
+        "wiki/sources/regime-choppy-05978126988f735d.md",
+        "wiki/sources/regime-mean-reverting-8fba8ed0d687df08.md",
+        "wiki/sources/regime-persistent-fb1b575803eec72c.md",
+        "wiki/sources/regime-trending-0a88e7c9fa2f1051.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 7,
+      "qualifies": true
+    },
+    "concepts/raw-ohlcv.md": {
+      "source_ids": [
+        "close-e483231851895bba",
+        "high-231f27b5cecee57f",
+        "low-a87335acda17fa6a",
+        "open-a584b301792805ee",
+        "technical-feature-catalog-v1-1d2320657b931c88",
+        "volume-2680fdb2783b68cc"
+      ],
+      "source_pages": [
+        "wiki/sources/close-e483231851895bba.md",
+        "wiki/sources/high-231f27b5cecee57f.md",
+        "wiki/sources/low-a87335acda17fa6a.md",
+        "wiki/sources/open-a584b301792805ee.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md",
+        "wiki/sources/volume-2680fdb2783b68cc.md"
+      ],
+      "count": 6,
+      "qualifies": true
+    },
+    "concepts/price-returns-and-momentum.md": {
+      "source_ids": [
+        "close-location-value-e7f6b49996fe0329",
+        "high-low-range-percent-29f68b32f1bf28b2",
+        "intraday-return-percent-edb4a51db484843f",
+        "log-return-10d-c6b6d87cc767ee37",
+        "log-return-1d-7cb66530802f3b1c",
+        "log-return-20d-cfab14a1a03cc63a",
+        "log-return-3d-eea0b7c9744947a3",
+        "log-return-5d-f1f7413a7912a5c7",
+        "open-gap-percent-a147bacdde4bfc87",
+        "price-momentum-10d-e310f00de7c4c61d",
+        "price-momentum-20d-b6b17bf6b6b033cc",
+        "price-momentum-5d-9b4c376776d12300",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/close-location-value-e7f6b49996fe0329.md",
+        "wiki/sources/high-low-range-percent-29f68b32f1bf28b2.md",
+        "wiki/sources/intraday-return-percent-edb4a51db484843f.md",
+        "wiki/sources/log-return-10d-c6b6d87cc767ee37.md",
+        "wiki/sources/log-return-1d-7cb66530802f3b1c.md",
+        "wiki/sources/log-return-20d-cfab14a1a03cc63a.md",
+        "wiki/sources/log-return-3d-eea0b7c9744947a3.md",
+        "wiki/sources/log-return-5d-f1f7413a7912a5c7.md",
+        "wiki/sources/open-gap-percent-a147bacdde4bfc87.md",
+        "wiki/sources/price-momentum-10d-e310f00de7c4c61d.md",
+        "wiki/sources/price-momentum-20d-b6b17bf6b6b033cc.md",
+        "wiki/sources/price-momentum-5d-9b4c376776d12300.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 13,
+      "qualifies": true
+    },
+    "concepts/moving-average-distance-and-spread.md": {
+      "source_ids": [
+        "close-to-ema-10d-32dcecef82584d38",
+        "close-to-ema-20d-c227fc99ecbb2b6f",
+        "close-to-ema-50d-22ac2d3cd6ab2883",
+        "close-to-ema-5d-5bfad2385d76e1e3",
+        "ema-10d-to-50d-spread-b9ee6c1e45699dfe",
+        "ema-5d-to-20d-spread-664f6a248deb93e8",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/close-to-ema-10d-32dcecef82584d38.md",
+        "wiki/sources/close-to-ema-20d-c227fc99ecbb2b6f.md",
+        "wiki/sources/close-to-ema-50d-22ac2d3cd6ab2883.md",
+        "wiki/sources/close-to-ema-5d-5bfad2385d76e1e3.md",
+        "wiki/sources/ema-10d-to-50d-spread-b9ee6c1e45699dfe.md",
+        "wiki/sources/ema-5d-to-20d-spread-664f6a248deb93e8.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 7,
+      "qualifies": true
+    },
+    "concepts/chaikin-money-flow.md": {
+      "source_ids": [
+        "cmf-change-5d-2131fc05097f425b",
+        "cmf-value-f4507f69b72ac157",
+        "crossover-cmf-69b98fb86d48d1d1",
+        "negative-cmf-ae994bd036056b8b",
+        "positive-cmf-f25d9bc4a51c3fda",
+        "strong-negative-cmf-820ea1ac31098c90",
+        "strong-positive-cmf-527cb72a2f6a1a31",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/cmf-change-5d-2131fc05097f425b.md",
+        "wiki/sources/cmf-value-f4507f69b72ac157.md",
+        "wiki/sources/crossover-cmf-69b98fb86d48d1d1.md",
+        "wiki/sources/negative-cmf-ae994bd036056b8b.md",
+        "wiki/sources/positive-cmf-f25d9bc4a51c3fda.md",
+        "wiki/sources/strong-negative-cmf-820ea1ac31098c90.md",
+        "wiki/sources/strong-positive-cmf-527cb72a2f6a1a31.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 8,
+      "qualifies": true
+    },
+    "concepts/historical-price-position.md": {
+      "source_ids": [
+        "distance-from-20d-high-a9d00df8a1572229",
+        "distance-from-20d-low-e46a83ab61725463",
+        "distance-from-60d-high-fddbebc4f63ea4b5",
+        "distance-from-60d-low-df4f4c9e39c70bee",
+        "price-zscore-20d-faf375113dd47eaa",
+        "price-zscore-60d-69ae0b0af292341e",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/distance-from-20d-high-a9d00df8a1572229.md",
+        "wiki/sources/distance-from-20d-low-e46a83ab61725463.md",
+        "wiki/sources/distance-from-60d-high-fddbebc4f63ea4b5.md",
+        "wiki/sources/distance-from-60d-low-df4f4c9e39c70bee.md",
+        "wiki/sources/price-zscore-20d-faf375113dd47eaa.md",
+        "wiki/sources/price-zscore-60d-69ae0b0af292341e.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 7,
+      "qualifies": true
+    },
+    "concepts/volume-activity.md": {
+      "source_ids": [
+        "dollar-volume-ratio-20d-7d0cc0bf704800f4",
+        "price-volume-divergence-20d-479884a35beae7b4",
+        "return-volume-correlation-20d-8d61638a384656e3",
+        "return-volume-correlation-60d-901b1cfd2fd2789b",
+        "technical-feature-catalog-v1-1d2320657b931c88",
+        "up-volume-share-20d-fc89bd6456b20391",
+        "volume-change-1d-698355a5148f6480",
+        "volume-change-5d-3bff3ce5f26118c6",
+        "volume-ratio-20d-942e0d7ead3779d9",
+        "volume-zscore-20d-e673609330670838",
+        "volume-zscore-60d-ce10f581504fc905"
+      ],
+      "source_pages": [
+        "wiki/sources/dollar-volume-ratio-20d-7d0cc0bf704800f4.md",
+        "wiki/sources/price-volume-divergence-20d-479884a35beae7b4.md",
+        "wiki/sources/return-volume-correlation-20d-8d61638a384656e3.md",
+        "wiki/sources/return-volume-correlation-60d-901b1cfd2fd2789b.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md",
+        "wiki/sources/up-volume-share-20d-fc89bd6456b20391.md",
+        "wiki/sources/volume-change-1d-698355a5148f6480.md",
+        "wiki/sources/volume-change-5d-3bff3ce5f26118c6.md",
+        "wiki/sources/volume-ratio-20d-942e0d7ead3779d9.md",
+        "wiki/sources/volume-zscore-20d-e673609330670838.md",
+        "wiki/sources/volume-zscore-60d-ce10f581504fc905.md"
+      ],
+      "count": 11,
+      "qualifies": true
+    },
+    "concepts/donchian-channel.md": {
+      "source_ids": [
+        "donchian-overbought-c911c485f9d48106",
+        "donchian-oversold-8ef99972024a5eb1",
+        "donchian-percent-b-da7c7e6cf4371517",
+        "donchian-width-36acbe5cb5eb4dbf",
+        "technical-feature-catalog-v1-1d2320657b931c88",
+        "width-donchian-decreasing-24bca532102dbe21",
+        "width-donchian-increasing-73b58236af259c34"
+      ],
+      "source_pages": [
+        "wiki/sources/donchian-overbought-c911c485f9d48106.md",
+        "wiki/sources/donchian-oversold-8ef99972024a5eb1.md",
+        "wiki/sources/donchian-percent-b-da7c7e6cf4371517.md",
+        "wiki/sources/donchian-width-36acbe5cb5eb4dbf.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md",
+        "wiki/sources/width-donchian-decreasing-24bca532102dbe21.md",
+        "wiki/sources/width-donchian-increasing-73b58236af259c34.md"
+      ],
+      "count": 7,
+      "qualifies": true
+    },
+    "concepts/fisher-transform.md": {
+      "source_ids": [
+        "fisher-change-5d-6f2cd504dc92e494",
+        "fisher-down-trend-6dee3bedbbed2a07",
+        "fisher-reversal-aa0200a1bd94710b",
+        "fisher-spread-68fa67422e42a1b9",
+        "fisher-transform-44035031608bb6fb",
+        "fisher-transform-trigger-a78ad92c576aeeb1",
+        "fisher-up-trend-14419d7d90160fcf",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/fisher-change-5d-6f2cd504dc92e494.md",
+        "wiki/sources/fisher-down-trend-6dee3bedbbed2a07.md",
+        "wiki/sources/fisher-reversal-aa0200a1bd94710b.md",
+        "wiki/sources/fisher-spread-68fa67422e42a1b9.md",
+        "wiki/sources/fisher-transform-44035031608bb6fb.md",
+        "wiki/sources/fisher-transform-trigger-a78ad92c576aeeb1.md",
+        "wiki/sources/fisher-up-trend-14419d7d90160fcf.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 8,
+      "qualifies": true
+    },
+    "concepts/foreign-flow.md": {
+      "source_ids": [
+        "foreign-accumulation-day-share-10d-93a92c2ebcb9b948",
+        "foreign-accumulation-day-share-20d-101c071ac5b98568",
+        "foreign-accumulation-day-share-5d-3b120f55e2538033",
+        "foreign-accumulation-day-share-60d-cb5d5e54cdc6a3e1",
+        "foreign-buy-share-10d-3d03593863278320",
+        "foreign-buy-share-1d-6997ff7d950b627a",
+        "foreign-buy-share-20d-b164e562c66cb34c",
+        "foreign-buy-share-5d-ba38cd83b3085239",
+        "foreign-buy-share-60d-5dcfec9ed3c09e25",
+        "foreign-flow-price-divergence-20d-e761953c489c1777",
+        "foreign-flow-price-divergence-60d-abaadf8afa4566ff",
+        "foreign-flow-return-correlation-20d-c92bd2740212a53d",
+        "foreign-flow-return-correlation-60d-33e69ccff4d15241",
+        "foreign-net-flow-signed-log-1cfe36be9ec80d51",
+        "foreign-net-flow-zscore-10d-f90991fc97bd29e7",
+        "foreign-net-flow-zscore-20d-9a51e2c15ad5ed22",
+        "foreign-net-flow-zscore-5d-e60c0f501cdbd0eb",
+        "foreign-net-flow-zscore-60d-01387f5210689cd8",
+        "foreign-net-intensity-10d-2b818723d59fcb43",
+        "foreign-net-intensity-1d-359f41a12b3684b9",
+        "foreign-net-intensity-20d-f6b68c8248d98872",
+        "foreign-net-intensity-5d-172f9ee38a2c137f",
+        "foreign-net-intensity-60d-95ed27ee19be0151",
+        "foreign-net-intensity-acceleration-5d-e2945e87cc935992",
+        "foreign-net-intensity-ema-5d-minus-20d-a40a4835f957977b",
+        "foreign-net-value-intensity-10d-f74accb807f7c530",
+        "foreign-net-value-intensity-20d-9ca97cbcb9689628",
+        "foreign-net-value-intensity-5d-bc1d1020b7953ddb",
+        "foreign-net-value-intensity-60d-ab60144eb2b96daa",
+        "foreign-participation-10d-9e6700cd4cc75440",
+        "foreign-participation-1d-4be87d5fb32639d8",
+        "foreign-participation-20d-88b63e41f67941ce",
+        "foreign-participation-5d-9a60304e21826089",
+        "foreign-participation-60d-5009075ad5e33bdb",
+        "foreign-sell-share-10d-9b9d11aafaa00076",
+        "foreign-sell-share-1d-9b38835e8a5c8799",
+        "foreign-sell-share-20d-f7e25b3fdafd874a",
+        "foreign-sell-share-5d-3785a4a2cbe16587",
+        "foreign-sell-share-60d-d98263506fbdfa45",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/foreign-accumulation-day-share-10d-93a92c2ebcb9b948.md",
+        "wiki/sources/foreign-accumulation-day-share-20d-101c071ac5b98568.md",
+        "wiki/sources/foreign-accumulation-day-share-5d-3b120f55e2538033.md",
+        "wiki/sources/foreign-accumulation-day-share-60d-cb5d5e54cdc6a3e1.md",
+        "wiki/sources/foreign-buy-share-10d-3d03593863278320.md",
+        "wiki/sources/foreign-buy-share-1d-6997ff7d950b627a.md",
+        "wiki/sources/foreign-buy-share-20d-b164e562c66cb34c.md",
+        "wiki/sources/foreign-buy-share-5d-ba38cd83b3085239.md",
+        "wiki/sources/foreign-buy-share-60d-5dcfec9ed3c09e25.md",
+        "wiki/sources/foreign-flow-price-divergence-20d-e761953c489c1777.md",
+        "wiki/sources/foreign-flow-price-divergence-60d-abaadf8afa4566ff.md",
+        "wiki/sources/foreign-flow-return-correlation-20d-c92bd2740212a53d.md",
+        "wiki/sources/foreign-flow-return-correlation-60d-33e69ccff4d15241.md",
+        "wiki/sources/foreign-net-flow-signed-log-1cfe36be9ec80d51.md",
+        "wiki/sources/foreign-net-flow-zscore-10d-f90991fc97bd29e7.md",
+        "wiki/sources/foreign-net-flow-zscore-20d-9a51e2c15ad5ed22.md",
+        "wiki/sources/foreign-net-flow-zscore-5d-e60c0f501cdbd0eb.md",
+        "wiki/sources/foreign-net-flow-zscore-60d-01387f5210689cd8.md",
+        "wiki/sources/foreign-net-intensity-10d-2b818723d59fcb43.md",
+        "wiki/sources/foreign-net-intensity-1d-359f41a12b3684b9.md",
+        "wiki/sources/foreign-net-intensity-20d-f6b68c8248d98872.md",
+        "wiki/sources/foreign-net-intensity-5d-172f9ee38a2c137f.md",
+        "wiki/sources/foreign-net-intensity-60d-95ed27ee19be0151.md",
+        "wiki/sources/foreign-net-intensity-acceleration-5d-e2945e87cc935992.md",
+        "wiki/sources/foreign-net-intensity-ema-5d-minus-20d-a40a4835f957977b.md",
+        "wiki/sources/foreign-net-value-intensity-10d-f74accb807f7c530.md",
+        "wiki/sources/foreign-net-value-intensity-20d-9ca97cbcb9689628.md",
+        "wiki/sources/foreign-net-value-intensity-5d-bc1d1020b7953ddb.md",
+        "wiki/sources/foreign-net-value-intensity-60d-ab60144eb2b96daa.md",
+        "wiki/sources/foreign-participation-10d-9e6700cd4cc75440.md",
+        "wiki/sources/foreign-participation-1d-4be87d5fb32639d8.md",
+        "wiki/sources/foreign-participation-20d-88b63e41f67941ce.md",
+        "wiki/sources/foreign-participation-5d-9a60304e21826089.md",
+        "wiki/sources/foreign-participation-60d-5009075ad5e33bdb.md",
+        "wiki/sources/foreign-sell-share-10d-9b9d11aafaa00076.md",
+        "wiki/sources/foreign-sell-share-1d-9b38835e8a5c8799.md",
+        "wiki/sources/foreign-sell-share-20d-f7e25b3fdafd874a.md",
+        "wiki/sources/foreign-sell-share-5d-3785a4a2cbe16587.md",
+        "wiki/sources/foreign-sell-share-60d-d98263506fbdfa45.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 40,
+      "qualifies": true
+    },
+    "concepts/keltner-channel.md": {
+      "source_ids": [
+        "keltner-overbought-865e14d5775f9db9",
+        "keltner-oversold-664ff7487bbe20ac",
+        "keltner-percent-b-8078b869e557a5c0",
+        "keltner-width-a428a53794cb52b8",
+        "technical-feature-catalog-v1-1d2320657b931c88",
+        "width-keltner-decreasing-f2aa406bdd08574c",
+        "width-keltner-increasing-6aa69f914e635d11"
+      ],
+      "source_pages": [
+        "wiki/sources/keltner-overbought-865e14d5775f9db9.md",
+        "wiki/sources/keltner-oversold-664ff7487bbe20ac.md",
+        "wiki/sources/keltner-percent-b-8078b869e557a5c0.md",
+        "wiki/sources/keltner-width-a428a53794cb52b8.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md",
+        "wiki/sources/width-keltner-decreasing-f2aa406bdd08574c.md",
+        "wiki/sources/width-keltner-increasing-6aa69f914e635d11.md"
+      ],
+      "count": 7,
+      "qualifies": true
+    },
+    "concepts/macd.md": {
+      "source_ids": [
+        "macd-histogram-change-5d-654cece602253071",
+        "macd-histogram-percent-39ea3f7efbbdf7fe",
+        "macd-near-0-8ace6cd29f42335d",
+        "macd-non-near-0-negative-946008fa57c20050",
+        "macd-non-near-0-positive-d08a84604e27101c",
+        "macd-percent-b68c9557a599c629",
+        "macd-signal-percent-b638939e3673f84a",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/macd-histogram-change-5d-654cece602253071.md",
+        "wiki/sources/macd-histogram-percent-39ea3f7efbbdf7fe.md",
+        "wiki/sources/macd-near-0-8ace6cd29f42335d.md",
+        "wiki/sources/macd-non-near-0-negative-946008fa57c20050.md",
+        "wiki/sources/macd-non-near-0-positive-d08a84604e27101c.md",
+        "wiki/sources/macd-percent-b68c9557a599c629.md",
+        "wiki/sources/macd-signal-percent-b638939e3673f84a.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 8,
+      "qualifies": true
+    },
+    "concepts/money-flow-index.md": {
+      "source_ids": [
+        "mfi-decreasing-1f7e6381508de511",
+        "mfi-increasing-181ca7133ba4a94c",
+        "mfi-overbought-8bac9302a7853946",
+        "mfi-oversold-f09196647b054737",
+        "mfi-value-94604e5c071d7d82",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/mfi-decreasing-1f7e6381508de511.md",
+        "wiki/sources/mfi-increasing-181ca7133ba4a94c.md",
+        "wiki/sources/mfi-overbought-8bac9302a7853946.md",
+        "wiki/sources/mfi-oversold-f09196647b054737.md",
+        "wiki/sources/mfi-value-94604e5c071d7d82.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 6,
+      "qualifies": true
+    },
+    "concepts/non-regular-trading.md": {
+      "source_ids": [
+        "non-regular-average-trade-value-1d-5599ec6f8de0875a",
+        "non-regular-average-trade-volume-1d-57e6074be655715b",
+        "non-regular-block-activity-57e526a26a8ccac2",
+        "non-regular-frequency-zscore-20d-2b89bf0af2b79fe8",
+        "non-regular-frequency-zscore-5d-bb48d97897ce6d04",
+        "non-regular-frequency-zscore-60d-b4def86e60e8c3a5",
+        "non-regular-value-share-1d-631d22ce29fc4c86",
+        "non-regular-value-share-20d-36645b4fc3ef4a2f",
+        "non-regular-value-share-5d-7ddd36cef97a5170",
+        "non-regular-value-share-60d-bc4e28f114ae5c0f",
+        "non-regular-value-zscore-20d-afbacbe5e9df7dec",
+        "non-regular-value-zscore-5d-357e892d191456e8",
+        "non-regular-value-zscore-60d-ed309b2a54bf3e4b",
+        "non-regular-volume-share-1d-ea63f354adf3aa64",
+        "non-regular-volume-share-20d-43f60a56df7a7d9d",
+        "non-regular-volume-share-5d-7212883ab536c99f",
+        "non-regular-volume-share-60d-5e7237ec0eb504d8",
+        "non-regular-volume-zscore-20d-064134bd57176dd3",
+        "non-regular-volume-zscore-5d-5d392c76cc8d22dc",
+        "non-regular-volume-zscore-60d-9a5928b40a4b7721",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/non-regular-average-trade-value-1d-5599ec6f8de0875a.md",
+        "wiki/sources/non-regular-average-trade-volume-1d-57e6074be655715b.md",
+        "wiki/sources/non-regular-block-activity-57e526a26a8ccac2.md",
+        "wiki/sources/non-regular-frequency-zscore-20d-2b89bf0af2b79fe8.md",
+        "wiki/sources/non-regular-frequency-zscore-5d-bb48d97897ce6d04.md",
+        "wiki/sources/non-regular-frequency-zscore-60d-b4def86e60e8c3a5.md",
+        "wiki/sources/non-regular-value-share-1d-631d22ce29fc4c86.md",
+        "wiki/sources/non-regular-value-share-20d-36645b4fc3ef4a2f.md",
+        "wiki/sources/non-regular-value-share-5d-7ddd36cef97a5170.md",
+        "wiki/sources/non-regular-value-share-60d-bc4e28f114ae5c0f.md",
+        "wiki/sources/non-regular-value-zscore-20d-afbacbe5e9df7dec.md",
+        "wiki/sources/non-regular-value-zscore-5d-357e892d191456e8.md",
+        "wiki/sources/non-regular-value-zscore-60d-ed309b2a54bf3e4b.md",
+        "wiki/sources/non-regular-volume-share-1d-ea63f354adf3aa64.md",
+        "wiki/sources/non-regular-volume-share-20d-43f60a56df7a7d9d.md",
+        "wiki/sources/non-regular-volume-share-5d-7212883ab536c99f.md",
+        "wiki/sources/non-regular-volume-share-60d-5e7237ec0eb504d8.md",
+        "wiki/sources/non-regular-volume-zscore-20d-064134bd57176dd3.md",
+        "wiki/sources/non-regular-volume-zscore-5d-5d392c76cc8d22dc.md",
+        "wiki/sources/non-regular-volume-zscore-60d-9a5928b40a4b7721.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 21,
+      "qualifies": true
+    },
+    "concepts/on-balance-volume.md": {
+      "source_ids": [
+        "obv-change-5d-normalized-346855859db0b4ed",
+        "obv-to-ma20-ratio-c2d23566c19a630d",
+        "on-balance-volume-decreasing-c4840f6fa222e994",
+        "on-balance-volume-increasing-819bc7853f9f5b54",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/obv-change-5d-normalized-346855859db0b4ed.md",
+        "wiki/sources/obv-to-ma20-ratio-c2d23566c19a630d.md",
+        "wiki/sources/on-balance-volume-decreasing-c4840f6fa222e994.md",
+        "wiki/sources/on-balance-volume-increasing-819bc7853f9f5b54.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 5,
+      "qualifies": true
+    },
+    "concepts/percentage-volume-oscillator.md": {
+      "source_ids": [
+        "pvo-histogram-7594ad0970594dd1",
+        "pvo-histogram-change-5d-cdec47ce27012f46",
+        "pvo-positive-9b2ee89577247318",
+        "pvo-signal-9372441fd37d5d93",
+        "pvo-value-3218f48141fc55fa",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/pvo-histogram-7594ad0970594dd1.md",
+        "wiki/sources/pvo-histogram-change-5d-cdec47ce27012f46.md",
+        "wiki/sources/pvo-positive-9b2ee89577247318.md",
+        "wiki/sources/pvo-signal-9372441fd37d5d93.md",
+        "wiki/sources/pvo-value-3218f48141fc55fa.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 6,
+      "qualifies": true
+    },
+    "concepts/dataset-schema.md": {
+      "source_ids": [
+        "readme-3186c44f3efd486e",
+        "readme-5797f994a447dff6",
+        "technical-feature-catalog-v1-1d2320657b931c88",
+        "technical-indicator-features-f987a0060aa4c002"
+      ],
+      "source_pages": [
+        "wiki/sources/readme-3186c44f3efd486e.md",
+        "wiki/sources/readme-5797f994a447dff6.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md",
+        "wiki/sources/technical-indicator-features-f987a0060aa4c002.md"
+      ],
+      "count": 4,
+      "qualifies": true
+    },
+    "concepts/ticker-csv-storage.md": {
+      "source_ids": [
+        "readme-3186c44f3efd486e"
+      ],
+      "source_pages": [
+        "wiki/sources/readme-3186c44f3efd486e.md"
+      ],
+      "count": 1,
+      "qualifies": false
+    },
+    "concepts/analytical-interpretation.md": {
+      "source_ids": [
+        "readme-5797f994a447dff6",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/readme-5797f994a447dff6.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "concepts/feature-methodology.md": {
+      "source_ids": [
+        "readme-5797f994a447dff6",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/readme-5797f994a447dff6.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "concepts/schema-aware-analysis.md": {
+      "source_ids": [
+        "readme-5797f994a447dff6",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/readme-5797f994a447dff6.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 2,
+      "qualifies": true
+    },
+    "concepts/rsi.md": {
+      "source_ids": [
+        "rsi-21-f6f96a800d686c10",
+        "rsi-7-dc7904ff6c6c8a86",
+        "rsi-7-minus-21-363844a4f10d7903",
+        "rsi-down-trend-743eb4b75b660dfd",
+        "rsi-rate-of-change-10-144a726ca5c253d9",
+        "rsi-rate-of-change-5-f3fdb873e1cd222f",
+        "rsi-up-trend-a1c5a089b82836de",
+        "rsi-value-2cdbd18637f678d7",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/rsi-21-f6f96a800d686c10.md",
+        "wiki/sources/rsi-7-dc7904ff6c6c8a86.md",
+        "wiki/sources/rsi-7-minus-21-363844a4f10d7903.md",
+        "wiki/sources/rsi-down-trend-743eb4b75b660dfd.md",
+        "wiki/sources/rsi-rate-of-change-10-144a726ca5c253d9.md",
+        "wiki/sources/rsi-rate-of-change-5-f3fdb873e1cd222f.md",
+        "wiki/sources/rsi-up-trend-a1c5a089b82836de.md",
+        "wiki/sources/rsi-value-2cdbd18637f678d7.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 9,
+      "qualifies": true
+    },
+    "concepts/stochastic-oscillator.md": {
+      "source_ids": [
+        "stochastic-d-value-080a661cb5c062ba",
+        "stochastic-j-c99d993aadb77fc5",
+        "stochastic-k-minus-d-762eab66ba7774c3",
+        "stochastic-k-value-20500022c94f93e0",
+        "stochastic-oscillator-overbought-d0700d666a955c4a",
+        "stochastic-oscillator-oversold-9df7f8314c55b15d",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/stochastic-d-value-080a661cb5c062ba.md",
+        "wiki/sources/stochastic-j-c99d993aadb77fc5.md",
+        "wiki/sources/stochastic-k-minus-d-762eab66ba7774c3.md",
+        "wiki/sources/stochastic-k-value-20500022c94f93e0.md",
+        "wiki/sources/stochastic-oscillator-overbought-d0700d666a955c4a.md",
+        "wiki/sources/stochastic-oscillator-oversold-9df7f8314c55b15d.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 7,
+      "qualifies": true
+    },
+    "concepts/supertrend.md": {
+      "source_ids": [
+        "supertrend-bearish-baa1cce2ca460769",
+        "supertrend-bullish-2ac1878bb5db2dfe",
+        "supertrend-change-65124dcb95db1c11",
+        "technical-feature-catalog-v1-1d2320657b931c88"
+      ],
+      "source_pages": [
+        "wiki/sources/supertrend-bearish-baa1cce2ca460769.md",
+        "wiki/sources/supertrend-bullish-2ac1878bb5db2dfe.md",
+        "wiki/sources/supertrend-change-65124dcb95db1c11.md",
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md"
+      ],
+      "count": 4,
+      "qualifies": true
+    },
+    "concepts/vortex.md": {
+      "source_ids": [
+        "technical-feature-catalog-v1-1d2320657b931c88",
+        "vortex-negative-4ef3c1aeddbd5a85",
+        "vortex-positive-01bfca5c30b71844",
+        "vortex-positive-direction-60da1c252352935d",
+        "vortex-spread-72574ea13902d126"
+      ],
+      "source_pages": [
+        "wiki/sources/technical-feature-catalog-v1-1d2320657b931c88.md",
+        "wiki/sources/vortex-negative-4ef3c1aeddbd5a85.md",
+        "wiki/sources/vortex-positive-01bfca5c30b71844.md",
+        "wiki/sources/vortex-positive-direction-60da1c252352935d.md",
+        "wiki/sources/vortex-spread-72574ea13902d126.md"
+      ],
+      "count": 5,
+      "qualifies": true
+    }
+  },
+  "threshold": 2
+}

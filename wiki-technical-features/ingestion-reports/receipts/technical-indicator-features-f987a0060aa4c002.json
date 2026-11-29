@@ -1,0 +1,18 @@
+{
+  "source_id": "technical-indicator-features-f987a0060aa4c002",
+  "page": "wiki/sources/technical-indicator-features-f987a0060aa4c002.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 205,
+    "ranges": [
+      [
+        1,
+        205
+      ]
+    ]
+  },
+  "entities": [],
+  "concepts": [
+    "concepts/dataset-schema.md"
+  ]
+}

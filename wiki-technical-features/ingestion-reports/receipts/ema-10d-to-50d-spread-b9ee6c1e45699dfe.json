@@ -1,0 +1,20 @@
+{
+  "source_id": "ema-10d-to-50d-spread-b9ee6c1e45699dfe",
+  "page": "wiki/sources/ema-10d-to-50d-spread-b9ee6c1e45699dfe.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/ema-10d-to-50d-spread.md"
+  ],
+  "concepts": [
+    "concepts/moving-average-distance-and-spread.md"
+  ]
+}

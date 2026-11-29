@@ -1,0 +1,20 @@
+{
+  "source_id": "accumulation-distribution-line-decreasin-5c5127744fbce53b",
+  "page": "wiki/sources/accumulation-distribution-line-decreasin-5c5127744fbce53b.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 33,
+    "ranges": [
+      [
+        1,
+        33
+      ]
+    ]
+  },
+  "entities": [
+    "entities/accumulation-distribution-line-decreasing.md"
+  ],
+  "concepts": [
+    "concepts/accumulation-distribution-line.md"
+  ]
+}

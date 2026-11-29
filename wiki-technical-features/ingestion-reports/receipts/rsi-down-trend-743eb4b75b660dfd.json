@@ -1,0 +1,20 @@
+{
+  "source_id": "rsi-down-trend-743eb4b75b660dfd",
+  "page": "wiki/sources/rsi-down-trend-743eb4b75b660dfd.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/rsi-down-trend.md"
+  ],
+  "concepts": [
+    "concepts/rsi.md"
+  ]
+}

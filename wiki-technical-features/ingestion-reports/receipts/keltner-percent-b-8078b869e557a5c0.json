@@ -1,0 +1,20 @@
+{
+  "source_id": "keltner-percent-b-8078b869e557a5c0",
+  "page": "wiki/sources/keltner-percent-b-8078b869e557a5c0.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/keltner-percent-b.md"
+  ],
+  "concepts": [
+    "concepts/keltner-channel.md"
+  ]
+}

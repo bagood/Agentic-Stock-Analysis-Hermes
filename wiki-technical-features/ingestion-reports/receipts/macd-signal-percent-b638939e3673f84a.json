@@ -1,0 +1,20 @@
+{
+  "source_id": "macd-signal-percent-b638939e3673f84a",
+  "page": "wiki/sources/macd-signal-percent-b638939e3673f84a.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/macd-signal-percent.md"
+  ],
+  "concepts": [
+    "concepts/macd.md"
+  ]
+}

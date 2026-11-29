@@ -1,0 +1,20 @@
+{
+  "source_id": "bull-power-80-percent-positives-7ac31a2a580830e5",
+  "page": "wiki/sources/bull-power-80-percent-positives-7ac31a2a580830e5.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/bull-power-80-percent-positives.md"
+  ],
+  "concepts": [
+    "concepts/elder-ray-bull-and-bear-power.md"
+  ]
+}

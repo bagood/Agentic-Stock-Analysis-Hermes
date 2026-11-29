@@ -1,0 +1,20 @@
+{
+  "source_id": "macd-non-near-0-positive-d08a84604e27101c",
+  "page": "wiki/sources/macd-non-near-0-positive-d08a84604e27101c.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/macd-non-near-0-positive.md"
+  ],
+  "concepts": [
+    "concepts/macd.md"
+  ]
+}

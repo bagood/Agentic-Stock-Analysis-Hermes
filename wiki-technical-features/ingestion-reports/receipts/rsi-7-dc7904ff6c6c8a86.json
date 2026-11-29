@@ -1,0 +1,20 @@
+{
+  "source_id": "rsi-7-dc7904ff6c6c8a86",
+  "page": "wiki/sources/rsi-7-dc7904ff6c6c8a86.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 34,
+    "ranges": [
+      [
+        1,
+        34
+      ]
+    ]
+  },
+  "entities": [
+    "entities/rsi-7.md"
+  ],
+  "concepts": [
+    "concepts/rsi.md"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "source_id": "foreign-net-intensity-5d-172f9ee38a2c137f",
+  "page": "wiki/sources/foreign-net-intensity-5d-172f9ee38a2c137f.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/foreign-net-intensity-5d.md"
+  ],
+  "concepts": [
+    "concepts/foreign-flow.md"
+  ]
+}

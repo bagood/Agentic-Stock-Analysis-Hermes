@@ -1,0 +1,80 @@
+---
+type: entity
+title: Log Return 20D
+description: Definition, scale, history, lag, interpretation, and source-listed peers for Log Return 20D.
+aliases: []
+created: '2026-11-14T02:02:32Z'
+generated:
+  by: llm-wiki-markdown/gpt-6
+  at: '2026-11-14T02:07:02Z'
+source_count: 2
+sources:
+- id: log-return-20d-cfab14a1a03cc63a
+  resource: ../sources/log-return-20d-cfab14a1a03cc63a.md
+  title: Log Return 20D — source card
+- id: technical-feature-catalog-v1-1d2320657b931c88
+  resource: ../sources/technical-feature-catalog-v1-1d2320657b931c88.md
+  title: Technical feature catalog v1 — source
+feature_name: Log Return 20D
+family: Price returns and momentum
+semantic_contract:
+  meaning: log(Close(t)) - log(Close(t-20))
+  unit_scale: natural-log return
+  lookback_sessions: 20-row difference
+  publication_lag_sessions: 0
+---
+
+# Log Return 20D
+
+<!-- BEGIN GENERATED -->
+## Identity and definition
+
+Exact feature identifier: `Log Return 20D`. Family: [Price returns and momentum](../concepts/price-returns-and-momentum.md). The catalog and card give the same definition:[^technical-feature-catalog-v1-1d2320657b931c88][^log-return-20d-cfab14a1a03cc63a]
+
+log(Close(t)) - log(Close(t-20))[^technical-feature-catalog-v1-1d2320657b931c88][^log-return-20d-cfab14a1a03cc63a]
+
+## Measurement contract
+
+| Property | Documented value |
+|---|---|
+| Output format / unit / scale | natural-log return[^technical-feature-catalog-v1-1d2320657b931c88][^log-return-20d-cfab14a1a03cc63a] |
+| History / parameters | 20-row difference[^technical-feature-catalog-v1-1d2320657b931c88][^log-return-20d-cfab14a1a03cc63a] |
+| Publication lag (sessions) | 0[^technical-feature-catalog-v1-1d2320657b931c88][^log-return-20d-cfab14a1a03cc63a] |
+
+## Interpretation and limitations
+
+- This is a log return. If a simple percentage return is needed, use 100 * (exp(value) - 1); do not relabel the raw value as an exact simple return.[^log-return-20d-cfab14a1a03cc63a]
+- Keep historical returns, opening gaps, intraday moves, and close location separate. A historical lookback does not define a future forecast horizon.[^log-return-20d-cfab14a1a03cc63a]
+- Catalog lag 0 means no extra publication shift is specified. It does not establish that a supplied session bar is complete or that data are current.[^log-return-20d-cfab14a1a03cc63a]
+
+Historical windows count trading observations, include the current row unless prior rows are explicit, and are not forecast horizons or guaranteed convergence warmups.[^log-return-20d-cfab14a1a03cc63a]
+
+## Inputs and relationships
+
+The expression and history above identify the documented calculation dependencies. Intermediates such as bands, stops, EMAs or cumulative series are named terms; a related link does not guarantee a supplied value.[^log-return-20d-cfab14a1a03cc63a]
+
+- [Log Return 10D](log-return-10d.md) — source-listed peer.[^log-return-20d-cfab14a1a03cc63a]
+- [Log Return 3D](log-return-3d.md) — source-listed peer.[^log-return-20d-cfab14a1a03cc63a]
+- [Log Return 1D](log-return-1d.md) — source-listed peer.[^log-return-20d-cfab14a1a03cc63a]
+- [Log Return 5D](log-return-5d.md) — source-listed peer.[^log-return-20d-cfab14a1a03cc63a]
+
+### Explicitly named formula inputs
+
+- [Close](close.md) — named in the definition.[^log-return-20d-cfab14a1a03cc63a]
+
+> Synthesis: This list matches literal documented field names in the formula. It does not expand undocumented algorithms or reinterpret every related peer as an input. Availability must be checked in actual data.
+
+> Synthesis: For retrieval, request this exact name only after checking the actual DataFrame header. Treat the displayed unit as semantic metadata, not a storage dtype. Use the supplied feature directly when reconstruction inputs or the full algorithm are unavailable. Related peers support contextual reading; the formula, rather than a peer link, establishes a calculation dependency.
+
+[Schema and field inventory](../concepts/dataset-schema.md) · [Methodology](../concepts/feature-methodology.md) · [Pandas guidance](../concepts/schema-aware-analysis.md)
+
+## Evidence boundary
+
+> Synthesis: Two accepted source IDs support this page. The catalog was reconstructed from local cards; this meets the materialization contract without establishing independent corroboration. No data values or statistical results are asserted here.
+
+[^log-return-20d-cfab14a1a03cc63a]: [Log Return 20D — source card](../sources/log-return-20d-cfab14a1a03cc63a.md)
+[^technical-feature-catalog-v1-1d2320657b931c88]: [Technical feature catalog v1 — source](../sources/technical-feature-catalog-v1-1d2320657b931c88.md)
+<!-- END GENERATED -->
+
+## Human notes
+

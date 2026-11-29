@@ -1,0 +1,77 @@
+{
+  "passed": true,
+  "discovered": 215,
+  "accepted": 215,
+  "processed_and_acknowledged": 215,
+  "skipped": 0,
+  "failed": 0,
+  "extensions": {
+    ".md": 213,
+    ".txt": 1,
+    ".json": 1
+  },
+  "knowledge_pages": {
+    "concept": 31,
+    "entity": 210,
+    "overview": 1,
+    "source": 215
+  },
+  "all_original_and_snapshot_hashes_match": true,
+  "all_sources_have_complete_exact_coverage": true,
+  "all_catalog_card_semantic_fields_match": true,
+  "exact_feature_pages": 210,
+  "families": {
+    "ATR trailing stop": 3,
+    "Accumulation Distribution Line": 3,
+    "Aroon": 6,
+    "Bollinger bands": 6,
+    "Chaikin Money Flow": 7,
+    "Directional movement and ADX": 8,
+    "Donchian channel": 6,
+    "Elder Ray bull and bear power": 6,
+    "Fisher transform": 7,
+    "Foreign flow": 39,
+    "Historical price position": 6,
+    "Keltner channel": 6,
+    "MACD": 7,
+    "Market regime": 6,
+    "Money Flow Index": 5,
+    "Moving-average distance and spread": 6,
+    "Non-regular trading": 20,
+    "On Balance Volume": 4,
+    "Percentage Volume Oscillator": 5,
+    "Price returns and momentum": 12,
+    "RSI": 8,
+    "Raw OHLCV": 5,
+    "Stochastic oscillator": 6,
+    "SuperTrend": 3,
+    "Volatility": 6,
+    "Volume activity": 10,
+    "Vortex": 4
+  },
+  "csv_listed_columns": 205,
+  "catalog_only_raw_fields": [
+    "Close",
+    "High",
+    "Low",
+    "Open",
+    "Volume"
+  ],
+  "source_listed_peer_links_verified": 815,
+  "explicit_named_input_links": 114,
+  "local_body_links_verified": 4673,
+  "all_synthesis_provenance_used_and_exact": true,
+  "remaining_candidates": {
+    "concepts/ticker-csv-storage.md": [
+      "readme-3186c44f3efd486e"
+    ]
+  },
+  "validation": {
+    "structural_errors": [],
+    "evidence_errors": [],
+    "warnings": [
+      "sources/readme-3186c44f3efd486e.md: candidate /concepts/ticker-csv-storage.md"
+    ],
+    "valid": true
+  }
+}

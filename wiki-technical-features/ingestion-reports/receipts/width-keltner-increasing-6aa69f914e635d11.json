@@ -1,0 +1,20 @@
+{
+  "source_id": "width-keltner-increasing-6aa69f914e635d11",
+  "page": "wiki/sources/width-keltner-increasing-6aa69f914e635d11.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/width-keltner-increasing.md"
+  ],
+  "concepts": [
+    "concepts/keltner-channel.md"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "source_id": "width-keltner-decreasing-f2aa406bdd08574c",
+  "page": "wiki/sources/width-keltner-decreasing-f2aa406bdd08574c.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/width-keltner-decreasing.md"
+  ],
+  "concepts": [
+    "concepts/keltner-channel.md"
+  ]
+}

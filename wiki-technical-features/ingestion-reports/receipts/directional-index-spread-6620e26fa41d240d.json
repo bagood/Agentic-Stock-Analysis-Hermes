@@ -1,0 +1,20 @@
+{
+  "source_id": "directional-index-spread-6620e26fa41d240d",
+  "page": "wiki/sources/directional-index-spread-6620e26fa41d240d.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/directional-index-spread.md"
+  ],
+  "concepts": [
+    "concepts/directional-movement-and-adx.md"
+  ]
+}

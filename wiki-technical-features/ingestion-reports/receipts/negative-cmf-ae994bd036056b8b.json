@@ -1,0 +1,20 @@
+{
+  "source_id": "negative-cmf-ae994bd036056b8b",
+  "page": "wiki/sources/negative-cmf-ae994bd036056b8b.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/negative-cmf.md"
+  ],
+  "concepts": [
+    "concepts/chaikin-money-flow.md"
+  ]
+}

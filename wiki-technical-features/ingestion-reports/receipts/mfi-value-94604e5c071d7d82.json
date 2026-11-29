@@ -1,0 +1,20 @@
+{
+  "source_id": "mfi-value-94604e5c071d7d82",
+  "page": "wiki/sources/mfi-value-94604e5c071d7d82.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/mfi-value.md"
+  ],
+  "concepts": [
+    "concepts/money-flow-index.md"
+  ]
+}

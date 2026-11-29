@@ -1,0 +1,20 @@
+{
+  "source_id": "foreign-participation-5d-9a60304e21826089",
+  "page": "wiki/sources/foreign-participation-5d-9a60304e21826089.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 36,
+    "ranges": [
+      [
+        1,
+        36
+      ]
+    ]
+  },
+  "entities": [
+    "entities/foreign-participation-5d.md"
+  ],
+  "concepts": [
+    "concepts/foreign-flow.md"
+  ]
+}

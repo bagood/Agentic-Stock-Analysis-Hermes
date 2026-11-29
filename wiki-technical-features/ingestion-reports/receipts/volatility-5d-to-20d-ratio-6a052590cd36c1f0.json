@@ -1,0 +1,20 @@
+{
+  "source_id": "volatility-5d-to-20d-ratio-6a052590cd36c1f0",
+  "page": "wiki/sources/volatility-5d-to-20d-ratio-6a052590cd36c1f0.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/volatility-5d-to-20d-ratio.md"
+  ],
+  "concepts": [
+    "concepts/volatility.md"
+  ]
+}

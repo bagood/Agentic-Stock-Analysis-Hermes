@@ -1,0 +1,20 @@
+{
+  "source_id": "vortex-negative-4ef3c1aeddbd5a85",
+  "page": "wiki/sources/vortex-negative-4ef3c1aeddbd5a85.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 34,
+    "ranges": [
+      [
+        1,
+        34
+      ]
+    ]
+  },
+  "entities": [
+    "entities/vortex-negative.md"
+  ],
+  "concepts": [
+    "concepts/vortex.md"
+  ]
+}

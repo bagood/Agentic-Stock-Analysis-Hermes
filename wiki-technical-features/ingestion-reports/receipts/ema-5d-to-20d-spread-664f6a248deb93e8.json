@@ -1,0 +1,20 @@
+{
+  "source_id": "ema-5d-to-20d-spread-664f6a248deb93e8",
+  "page": "wiki/sources/ema-5d-to-20d-spread-664f6a248deb93e8.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/ema-5d-to-20d-spread.md"
+  ],
+  "concepts": [
+    "concepts/moving-average-distance-and-spread.md"
+  ]
+}

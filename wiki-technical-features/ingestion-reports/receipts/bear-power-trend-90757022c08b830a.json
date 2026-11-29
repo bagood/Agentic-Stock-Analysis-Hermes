@@ -1,0 +1,20 @@
+{
+  "source_id": "bear-power-trend-90757022c08b830a",
+  "page": "wiki/sources/bear-power-trend-90757022c08b830a.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/bear-power-trend.md"
+  ],
+  "concepts": [
+    "concepts/elder-ray-bull-and-bear-power.md"
+  ]
+}

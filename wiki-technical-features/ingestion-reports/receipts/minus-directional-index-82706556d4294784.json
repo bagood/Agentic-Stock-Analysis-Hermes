@@ -1,0 +1,20 @@
+{
+  "source_id": "minus-directional-index-82706556d4294784",
+  "page": "wiki/sources/minus-directional-index-82706556d4294784.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 34,
+    "ranges": [
+      [
+        1,
+        34
+      ]
+    ]
+  },
+  "entities": [
+    "entities/minus-directional-index.md"
+  ],
+  "concepts": [
+    "concepts/directional-movement-and-adx.md"
+  ]
+}

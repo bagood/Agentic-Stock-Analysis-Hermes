@@ -1,0 +1,20 @@
+{
+  "source_id": "non-regular-value-zscore-60d-ed309b2a54bf3e4b",
+  "page": "wiki/sources/non-regular-value-zscore-60d-ed309b2a54bf3e4b.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/non-regular-value-zscore-60d.md"
+  ],
+  "concepts": [
+    "concepts/non-regular-trading.md"
+  ]
+}

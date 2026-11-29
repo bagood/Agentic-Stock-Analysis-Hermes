@@ -1,0 +1,20 @@
+{
+  "source_id": "close-location-value-e7f6b49996fe0329",
+  "page": "wiki/sources/close-location-value-e7f6b49996fe0329.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/close-location-value.md"
+  ],
+  "concepts": [
+    "concepts/price-returns-and-momentum.md"
+  ]
+}

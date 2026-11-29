@@ -1,0 +1,20 @@
+{
+  "source_id": "price-momentum-10d-e310f00de7c4c61d",
+  "page": "wiki/sources/price-momentum-10d-e310f00de7c4c61d.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/price-momentum-10d.md"
+  ],
+  "concepts": [
+    "concepts/price-returns-and-momentum.md"
+  ]
+}

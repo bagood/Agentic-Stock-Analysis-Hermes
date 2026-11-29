@@ -1,0 +1,20 @@
+{
+  "source_id": "macd-percent-b68c9557a599c629",
+  "page": "wiki/sources/macd-percent-b68c9557a599c629.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/macd-percent.md"
+  ],
+  "concepts": [
+    "concepts/macd.md"
+  ]
+}

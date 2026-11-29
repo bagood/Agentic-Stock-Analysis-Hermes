@@ -1,0 +1,205 @@
+ADL Change 5D Normalized
+ADX Change 5D
+ADX Strong Trend
+ADX Value
+ADXR Value
+ATR Bearish
+ATR Bullish
+ATR Percent 14D
+ATR Stop Distance Percent
+Accumulation Distribution Line Decreasing
+Accumulation Distribution Line Increasing
+Aroon Change Position
+Aroon Down
+Aroon Down Trend
+Aroon Oscillator
+Aroon Up
+Aroon Up Trend
+Bear Power 80% Negatives
+Bear Power Percent
+Bear Power Trend
+Bollinger Overbought
+Bollinger Oversold
+Bollinger Percent B
+Bollinger Width
+Bull Power 80% Positives
+Bull Power Percent
+Bull Power Up Trend
+CMF Change 5D
+CMF Value
+Choppiness Index 14D
+Close Location Value
+Close to EMA 10D
+Close to EMA 20D
+Close to EMA 50D
+Close to EMA 5D
+Crossover CMF
+Directional Index Spread
+Distance From 20D High
+Distance From 20D Low
+Distance From 60D High
+Distance From 60D Low
+Dollar Volume Ratio 20D
+Donchian Overbought
+Donchian Oversold
+Donchian Percent B
+Donchian Width
+EMA 10D to 50D Spread
+EMA 5D to 20D Spread
+Fisher Change 5D
+Fisher Down Trend
+Fisher Reversal
+Fisher Spread
+Fisher Transform
+Fisher Transform Trigger
+Fisher Up trend
+Foreign Accumulation Day Share 10D
+Foreign Accumulation Day Share 20D
+Foreign Accumulation Day Share 5D
+Foreign Accumulation Day Share 60D
+Foreign Buy Share 10D
+Foreign Buy Share 1D
+Foreign Buy Share 20D
+Foreign Buy Share 5D
+Foreign Buy Share 60D
+Foreign Flow Price Divergence 20D
+Foreign Flow Price Divergence 60D
+Foreign Flow Return Correlation 20D
+Foreign Flow Return Correlation 60D
+Foreign Net Flow Signed Log
+Foreign Net Flow ZScore 10D
+Foreign Net Flow ZScore 20D
+Foreign Net Flow ZScore 5D
+Foreign Net Flow ZScore 60D
+Foreign Net Intensity 10D
+Foreign Net Intensity 1D
+Foreign Net Intensity 20D
+Foreign Net Intensity 5D
+Foreign Net Intensity 60D
+Foreign Net Intensity Acceleration 5D
+Foreign Net Intensity EMA 5D Minus 20D
+Foreign Net Value Intensity 10D
+Foreign Net Value Intensity 20D
+Foreign Net Value Intensity 5D
+Foreign Net Value Intensity 60D
+Foreign Participation 10D
+Foreign Participation 1D
+Foreign Participation 20D
+Foreign Participation 5D
+Foreign Participation 60D
+Foreign Sell Share 10D
+Foreign Sell Share 1D
+Foreign Sell Share 20D
+Foreign Sell Share 5D
+Foreign Sell Share 60D
+High Low Range Percent
+Hurst Exponent 100D
+Intraday Return Percent
+Keltner Overbought
+Keltner Oversold
+Keltner Percent B
+Keltner Width
+Log Return 10D
+Log Return 1D
+Log Return 20D
+Log Return 3D
+Log Return 5D
+MACD Histogram Change 5D
+MACD Histogram Percent
+MACD Near 0
+MACD Non-Near 0 Negative
+MACD Non-Near 0 Positive
+MACD Percent
+MACD Signal Percent
+MFI Decreasing
+MFI Increasing
+MFI Overbought
+MFI Oversold
+MFI Value
+Minus Directional Index
+Negative CMF
+Non Regular Average Trade Value 1D
+Non Regular Average Trade Volume 1D
+Non Regular Block Activity
+Non Regular Frequency ZScore 20D
+Non Regular Frequency ZScore 5D
+Non Regular Frequency ZScore 60D
+Non Regular Value Share 1D
+Non Regular Value Share 20D
+Non Regular Value Share 5D
+Non Regular Value Share 60D
+Non Regular Value ZScore 20D
+Non Regular Value ZScore 5D
+Non Regular Value ZScore 60D
+Non Regular Volume Share 1D
+Non Regular Volume Share 20D
+Non Regular Volume Share 5D
+Non Regular Volume Share 60D
+Non Regular Volume ZScore 20D
+Non Regular Volume ZScore 5D
+Non Regular Volume ZScore 60D
+OBV Change 5D Normalized
+OBV to MA20 Ratio
+On Balance Volume Decreasing
+On Balance Volume Increasing
+Open Gap Percent
+PVO Histogram
+PVO Histogram Change 5D
+PVO Positive
+PVO Signal
+PVO Value
+Plus Directional Index
+Positive CMF
+Positive Direction
+Price Momentum 10D
+Price Momentum 20D
+Price Momentum 5D
+Price Volume Divergence 20D
+Price ZScore 20D
+Price ZScore 60D
+RSI 21
+RSI 7
+RSI 7 Minus 21
+RSI Down Trend
+RSI Rate of Change 10
+RSI Rate of Change 5
+RSI Up Trend
+RSI Value
+Realized Volatility 20D
+Realized Volatility 5D
+Realized Volatility 60D
+Regime Choppy
+Regime Mean Reverting
+Regime Persistent
+Regime Trending
+Return Volume Correlation 20D
+Return Volume Correlation 60D
+Stochastic D Value
+Stochastic J
+Stochastic K Minus D
+Stochastic K Value
+Stochastic Oscillator Overbought
+Stochastic Oscillator Oversold
+Strong Negative CMF
+Strong Positive CMF
+SuperTrend Bearish
+SuperTrend Bullish
+SuperTrend Change
+Up Volume Share 20D
+Volatility 20D to 60D Ratio
+Volatility 5D to 20D Ratio
+Volume Change 1D
+Volume Change 5D
+Volume Ratio 20D
+Volume ZScore 20D
+Volume ZScore 60D
+Vortex Negative
+Vortex Positive
+Vortex Positive Direction
+Vortex Spread
+Width Bollinger Decreasing
+Width Bollinger Increasing
+Width Donchian Decreasing
+Width Donchian Increasing
+Width Keltner Decreasing
+Width Keltner Increasing

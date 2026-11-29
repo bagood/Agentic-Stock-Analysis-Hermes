@@ -1,0 +1,19 @@
+{
+  "source_id": "readme-3186c44f3efd486e",
+  "page": "wiki/sources/readme-3186c44f3efd486e.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 5,
+    "ranges": [
+      [
+        1,
+        5
+      ]
+    ]
+  },
+  "entities": [],
+  "concepts": [
+    "concepts/dataset-schema.md",
+    "concepts/ticker-csv-storage.md"
+  ]
+}

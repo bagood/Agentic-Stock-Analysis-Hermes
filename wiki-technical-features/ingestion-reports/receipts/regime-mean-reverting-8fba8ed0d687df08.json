@@ -1,0 +1,20 @@
+{
+  "source_id": "regime-mean-reverting-8fba8ed0d687df08",
+  "page": "wiki/sources/regime-mean-reverting-8fba8ed0d687df08.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/regime-mean-reverting.md"
+  ],
+  "concepts": [
+    "concepts/market-regime.md"
+  ]
+}

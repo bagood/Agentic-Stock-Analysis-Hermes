@@ -1,0 +1,20 @@
+{
+  "source_id": "close-e483231851895bba",
+  "page": "wiki/sources/close-e483231851895bba.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 34,
+    "ranges": [
+      [
+        1,
+        34
+      ]
+    ]
+  },
+  "entities": [
+    "entities/close.md"
+  ],
+  "concepts": [
+    "concepts/raw-ohlcv.md"
+  ]
+}

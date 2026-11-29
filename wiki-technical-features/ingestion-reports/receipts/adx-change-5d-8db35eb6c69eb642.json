@@ -1,0 +1,20 @@
+{
+  "source_id": "adx-change-5d-8db35eb6c69eb642",
+  "page": "wiki/sources/adx-change-5d-8db35eb6c69eb642.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/adx-change-5d.md"
+  ],
+  "concepts": [
+    "concepts/directional-movement-and-adx.md"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "source_id": "regime-choppy-05978126988f735d",
+  "page": "wiki/sources/regime-choppy-05978126988f735d.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/regime-choppy.md"
+  ],
+  "concepts": [
+    "concepts/market-regime.md"
+  ]
+}

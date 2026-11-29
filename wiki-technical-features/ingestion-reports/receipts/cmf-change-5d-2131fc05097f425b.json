@@ -1,0 +1,20 @@
+{
+  "source_id": "cmf-change-5d-2131fc05097f425b",
+  "page": "wiki/sources/cmf-change-5d-2131fc05097f425b.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/cmf-change-5d.md"
+  ],
+  "concepts": [
+    "concepts/chaikin-money-flow.md"
+  ]
+}

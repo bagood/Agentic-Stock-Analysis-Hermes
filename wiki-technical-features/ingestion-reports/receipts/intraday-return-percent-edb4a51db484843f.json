@@ -1,0 +1,20 @@
+{
+  "source_id": "intraday-return-percent-edb4a51db484843f",
+  "page": "wiki/sources/intraday-return-percent-edb4a51db484843f.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/intraday-return-percent.md"
+  ],
+  "concepts": [
+    "concepts/price-returns-and-momentum.md"
+  ]
+}

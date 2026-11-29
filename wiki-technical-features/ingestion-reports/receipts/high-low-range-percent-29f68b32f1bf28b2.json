@@ -1,0 +1,20 @@
+{
+  "source_id": "high-low-range-percent-29f68b32f1bf28b2",
+  "page": "wiki/sources/high-low-range-percent-29f68b32f1bf28b2.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/high-low-range-percent.md"
+  ],
+  "concepts": [
+    "concepts/price-returns-and-momentum.md"
+  ]
+}

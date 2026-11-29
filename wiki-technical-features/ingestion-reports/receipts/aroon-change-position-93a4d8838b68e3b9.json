@@ -1,0 +1,20 @@
+{
+  "source_id": "aroon-change-position-93a4d8838b68e3b9",
+  "page": "wiki/sources/aroon-change-position-93a4d8838b68e3b9.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 36,
+    "ranges": [
+      [
+        1,
+        36
+      ]
+    ]
+  },
+  "entities": [
+    "entities/aroon-change-position.md"
+  ],
+  "concepts": [
+    "concepts/aroon.md"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "source_id": "mfi-overbought-8bac9302a7853946",
+  "page": "wiki/sources/mfi-overbought-8bac9302a7853946.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 36,
+    "ranges": [
+      [
+        1,
+        36
+      ]
+    ]
+  },
+  "entities": [
+    "entities/mfi-overbought.md"
+  ],
+  "concepts": [
+    "concepts/money-flow-index.md"
+  ]
+}

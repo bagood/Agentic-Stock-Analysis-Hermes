@@ -1,0 +1,20 @@
+{
+  "source_id": "positive-cmf-f25d9bc4a51c3fda",
+  "page": "wiki/sources/positive-cmf-f25d9bc4a51c3fda.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/positive-cmf.md"
+  ],
+  "concepts": [
+    "concepts/chaikin-money-flow.md"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "source_id": "foreign-sell-share-60d-d98263506fbdfa45",
+  "page": "wiki/sources/foreign-sell-share-60d-d98263506fbdfa45.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/foreign-sell-share-60d.md"
+  ],
+  "concepts": [
+    "concepts/foreign-flow.md"
+  ]
+}

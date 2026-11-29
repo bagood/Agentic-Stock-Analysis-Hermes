@@ -1,0 +1,20 @@
+{
+  "source_id": "stochastic-oscillator-oversold-9df7f8314c55b15d",
+  "page": "wiki/sources/stochastic-oscillator-oversold-9df7f8314c55b15d.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 36,
+    "ranges": [
+      [
+        1,
+        36
+      ]
+    ]
+  },
+  "entities": [
+    "entities/stochastic-oscillator-oversold.md"
+  ],
+  "concepts": [
+    "concepts/stochastic-oscillator.md"
+  ]
+}

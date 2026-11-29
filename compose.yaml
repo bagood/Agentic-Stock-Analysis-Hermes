@@ -1,0 +1,158 @@
+services:
+  agentic-stock-analysis-hermes:
+    image: "${HERMES_IMAGE:?Set HERMES_IMAGE in .env}"
+    command: ["/bin/sh", "/etc/start-stock-analysis-gateway.sh"]
+    restart: unless-stopped
+    environment:
+      S6_BEHAVIOUR_IF_STAGE2_FAILS: "2"
+      BASE_ML: "${BASE_ML_DOCKER:-${BASE_ML}}"
+      HERMES_BIN: hermes
+      UPSIDE_ANALYSIS_OUTPUT_DIR: "${UPSIDE_ANALYSIS_OUTPUT_DIR}"
+      TICKER_COUNT: "${TICKER_COUNT}"
+      HERMES_PROFILE_5DD: "${HERMES_PROFILE_5DD}"
+      HERMES_PROFILE_10DD: "${HERMES_PROFILE_10DD}"
+      UPSIDE_ANALYSIS_MODEL: "${UPSIDE_ANALYSIS_MODEL:-}"
+    ports:
+      - "127.0.0.1:9121:9120"
+    configs:
+      # Run after Hermes prepares /opt/data and before it restores profile gateways.
+      - source: sync-stock-analysis
+        target: /etc/cont-init.d/016-sync-stock-analysis
+        mode: 0555
+      - source: start-stock-analysis-gateway
+        target: /etc/start-stock-analysis-gateway.sh
+        mode: 0444
+    volumes:
+      - agentic-stock-analysis-hermes-data:/opt/data
+      - type: bind
+        source: ./analysisRunner.py
+        target: /stock-analysis-source/analysisRunner.py
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ./instructions
+        target: /stock-analysis-source/instructions
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ./promptBuilder
+        target: /stock-analysis-source/promptBuilder
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ./tickerSelection
+        target: /stock-analysis-source/tickerSelection
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ./wiki-technical-features
+        target: /stock-analysis-source/wiki-technical-features
+        read_only: true
+        bind:
+          create_host_path: false
+
+configs:
+  start-stock-analysis-gateway:
+    content: |
+      #!/bin/sh
+      set -eu
+
+      : "$${HERMES_PROFILE_5DD:?Set HERMES_PROFILE_5DD in .env}"
+      : "$${HERMES_PROFILE_10DD:?Set HERMES_PROFILE_10DD in .env}"
+
+      (
+        # Serialize profile creation on the shared data volume.
+        exec 9</opt/data
+        flock -x 9
+
+        for profile in "$$HERMES_PROFILE_5DD" "$$HERMES_PROFILE_10DD"; do
+          if hermes profile show -- "$$profile" >/dev/null 2>&1; then
+            echo "Hermes profile already exists: $$profile"
+          else
+            echo "Creating Hermes profile: $$profile"
+            hermes profile create --clone-from default --no-alias -- "$$profile"
+          fi
+        done
+      )
+
+      exec hermes gateway run
+
+  sync-stock-analysis:
+    content: |
+      #!/bin/sh
+      set -eu
+
+      workspace=/opt/data/home
+      wiki="$$workspace/wiki"
+
+      # Serialize refreshes from containers sharing the data volume.
+      exec 9</opt/data
+      flock -x 9
+
+      if [ -L "$$workspace" ] || [ -L "$$wiki" ]; then
+        echo "Cannot sync stock analysis directories through a symlink: $$workspace or $$wiki" >&2
+        exit 1
+      fi
+
+      # Finish copying every source before removing any existing copies.
+      staged=$$(mktemp -d /opt/data/.stock-analysis-sync.XXXXXX)
+      trap 'rm -rf -- "$$staged"' EXIT
+      for name in analysisRunner.py instructions promptBuilder tickerSelection wiki-technical-features; do
+        cp -a --no-preserve=ownership -- "/stock-analysis-source/$$name" "$$staged/$$name"
+        chown -hR hermes:hermes "$$staged/$$name"
+      done
+
+      if [ ! -d "$$wiki" ]; then
+        install -d -o hermes -g hermes -- "$$wiki"
+      fi
+      for destination in \
+        "$$workspace/analysisRunner.py" \
+        "$$workspace/instructions" \
+        "$$workspace/promptBuilder" \
+        "$$workspace/tickerSelection" \
+        "$$wiki/wiki-technical-features"; do
+        rm -rf -- "$$destination"
+        mv -T -- "$$staged/$${destination##*/}" "$$destination"
+      done
+      echo "Refreshed stock analysis directories in $$workspace"
+
+      # Register in the default profile's cron store before the gateway starts.
+      cd /opt/hermes
+      /command/s6-setuidgid hermes env HOME=/opt/data HERMES_HOME=/opt/data \
+        /opt/hermes/.venv/bin/python - <<'PY'
+      from pathlib import Path
+
+      from cron.jobs import create_job, load_jobs
+      from utils import atomic_write_text
+
+      job_name = "stock-upside-analysis"
+      wrapper = Path("/opt/data/scripts") / f"{job_name}.sh"
+      wrapper.parent.mkdir(exist_ok=True)
+      atomic_write_text(
+          wrapper,
+          "#!/bin/sh\n"
+          "export TZ=Asia/Jakarta\n"
+          "exec /opt/hermes/.venv/bin/python -u /opt/data/home/analysisRunner.py\n",
+      )
+
+      if any((job.get("name") or "").casefold() == job_name for job in load_jobs()):
+          print(f"Hermes cron job already exists: {job_name}")
+      else:
+          job = create_job(
+              prompt=None,
+              schedule="0 18 * * 1-5",
+              name=job_name,
+              deliver="local",
+              script=wrapper.name,
+              no_agent=True,
+              timezone="Asia/Jakarta",
+          )
+          print(f"Created Hermes cron job {job_name}: {job['id']}")
+      PY
+
+volumes:
+  agentic-stock-analysis-hermes-data:

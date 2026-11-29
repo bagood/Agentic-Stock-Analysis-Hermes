@@ -1,0 +1,20 @@
+{
+  "source_id": "fisher-reversal-aa0200a1bd94710b",
+  "page": "wiki/sources/fisher-reversal-aa0200a1bd94710b.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 36,
+    "ranges": [
+      [
+        1,
+        36
+      ]
+    ]
+  },
+  "entities": [
+    "entities/fisher-reversal.md"
+  ],
+  "concepts": [
+    "concepts/fisher-transform.md"
+  ]
+}

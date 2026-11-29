@@ -1,0 +1,20 @@
+{
+  "source_id": "keltner-overbought-865e14d5775f9db9",
+  "page": "wiki/sources/keltner-overbought-865e14d5775f9db9.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 36,
+    "ranges": [
+      [
+        1,
+        36
+      ]
+    ]
+  },
+  "entities": [
+    "entities/keltner-overbought.md"
+  ],
+  "concepts": [
+    "concepts/keltner-channel.md"
+  ]
+}

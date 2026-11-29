@@ -1,0 +1,20 @@
+{
+  "source_id": "fisher-up-trend-14419d7d90160fcf",
+  "page": "wiki/sources/fisher-up-trend-14419d7d90160fcf.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/fisher-up-trend.md"
+  ],
+  "concepts": [
+    "concepts/fisher-transform.md"
+  ]
+}

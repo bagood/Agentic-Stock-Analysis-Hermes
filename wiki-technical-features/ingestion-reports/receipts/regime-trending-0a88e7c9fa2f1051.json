@@ -1,0 +1,20 @@
+{
+  "source_id": "regime-trending-0a88e7c9fa2f1051",
+  "page": "wiki/sources/regime-trending-0a88e7c9fa2f1051.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 35,
+    "ranges": [
+      [
+        1,
+        35
+      ]
+    ]
+  },
+  "entities": [
+    "entities/regime-trending.md"
+  ],
+  "concepts": [
+    "concepts/market-regime.md"
+  ]
+}

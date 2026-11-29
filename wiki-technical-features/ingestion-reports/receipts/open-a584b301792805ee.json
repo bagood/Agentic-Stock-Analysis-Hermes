@@ -1,0 +1,20 @@
+{
+  "source_id": "open-a584b301792805ee",
+  "page": "wiki/sources/open-a584b301792805ee.md",
+  "coverage": {
+    "complete": true,
+    "total_lines": 34,
+    "ranges": [
+      [
+        1,
+        34
+      ]
+    ]
+  },
+  "entities": [
+    "entities/open.md"
+  ],
+  "concepts": [
+    "concepts/raw-ohlcv.md"
+  ]
+}

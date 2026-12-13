@@ -16,9 +16,11 @@ venv/
 .coverage
 .coverage.*
 htmlcov/
+.ipynb_checkpoints
 
 # Generated stock analysis reports
 /upsideAnalysis/
+/entryStrategy/
 
 # Local Docker Compose overrides
 /compose.override.yaml

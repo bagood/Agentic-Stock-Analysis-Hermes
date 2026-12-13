@@ -56,3 +56,29 @@ def _get_both_recommendations() -> dict[str, dict[str, float | None]]:
         }
         for ticker in dict.fromkeys([*data_5dd, *data_10dd])
     }
+
+def _get_active_tickers() -> dict:
+    trading_windows = ['5dd', '10dd']
+    active_tickers = {}
+    
+    for window in trading_windows:
+        params = {"userId": 1}
+        headers = {"Accept": "application/json"}
+        
+        try:
+            url = f"http://127.0.0.1:8001/stocks?trading_window={window}"
+            response = requests.get(url, params=params, headers=headers, timeout=10)
+            
+            response.raise_for_status()
+            
+            data = response.json()
+
+            active_tickers[window] = data
+        
+        except requests.exceptions.HTTPError as http_err:
+            print(f"HTTP error occurred: {http_err}")
+            
+        except requests.exceptions.RequestException as err:
+            print(f"Request failed: {err}")
+
+    return active_tickers

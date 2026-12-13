@@ -3,13 +3,13 @@
 import json
 import argparse
 
-from tickerSelection.helper import _get_both_recommendations
+from tickerSelection.helper import _get_both_recommendations, _get_active_tickers
 
 
 def select_tickers_to_analyze(
     all_data: dict[str, dict[str, float | None]],
     n_selected: int,
-) -> tuple[list[str], list[str]]:
+) -> tuple[list[str], list[str], list[str], list[str]]:
     """
     Select up to the requested number of tickers for each window.
 
@@ -59,7 +59,12 @@ def select_tickers_to_analyze(
     )
     selected_10dd = [ticker for ticker, _ in sorted_10dd[:n_selected]]
 
-    return selected_5dd, selected_10dd
+    active_tickers = _get_active_tickers()
+
+    selected_upside_5dd = list(set(selected_5dd).union(active_tickers['5dd']))
+    selected_upside_10dd = list(set(selected_10dd).union(active_tickers['10dd']))
+
+    return selected_upside_5dd, selected_upside_10dd, selected_5dd, selected_10dd
 
 
 def main() -> None:
@@ -79,9 +84,12 @@ def main() -> None:
         parser.error("n_selected must be non-negative")
 
     all_data = _get_both_recommendations() if args.n_selected else {}
-    selected_5dd, selected_10dd = select_tickers_to_analyze(all_data, args.n_selected)
-    print(json.dumps({"5dd": selected_5dd, "10dd": selected_10dd}))
+    selected_upside_5dd, selected_upside_10dd, selected_entry_5dd, selected_entry_10dd = select_tickers_to_analyze(all_data, args.n_selected)
+    print(json.dumps({
+        "upside_5dd": selected_upside_5dd, "upside_10dd": selected_upside_10dd,
+        "entry_5dd": selected_entry_5dd, "entry_10dd": selected_entry_10dd
 
+    }))
 
 if __name__ == "__main__":
     main()

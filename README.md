@@ -64,6 +64,18 @@ docker compose exec agentic-stock-analysis-hermes hermes chat
 
 Send a short prompt to verify the model connection, then exit with `/quit`. Hermes CLI chat connects to the gateway over a local WebSocket. A one-off `docker compose run` container has its own loopback interface, which can cause a gateway connection failure even when it shares the Hermes data volume. [Hermes CLI guide](https://hermes-agent.nousresearch.com/docs/user-guide/cli)
 
+## Ask about stock reports
+
+The gateway startup creates the `stock-analysis-qa` profile from the default Hermes profile on first run. At each startup it syncs [agentSoul.md](agentSoul.md) to the profile's `SOUL.md`, so edit `agentSoul.md` to update its behavior. The profile reads the reports generated in the upside analysis and entry strategy output directories.
+
+Select `stock-analysis-qa` in the Webapp's agent selector, or open it from the terminal.
+
+```sh
+docker compose exec -u hermes agentic-stock-analysis-hermes hermes -p stock-analysis-qa chat
+```
+
+For example, ask “What would confirm an entry for BBCA in its latest 5-session report?”
+
 ## Stop the service
 
 ```sh

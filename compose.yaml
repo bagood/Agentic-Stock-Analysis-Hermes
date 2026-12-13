@@ -26,6 +26,12 @@ services:
     volumes:
       - agentic-stock-analysis-hermes-data:/opt/data
       - type: bind
+        source: ./agentSoul.md
+        target: /stock-analysis-source/agentSoul.md
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
         source: ./analysisRunner.py
         target: /stock-analysis-source/analysisRunner.py
         read_only: true
@@ -65,12 +71,18 @@ configs:
       : "$${HERMES_PROFILE_5DD:?Set HERMES_PROFILE_5DD in .env}"
       : "$${HERMES_PROFILE_10DD:?Set HERMES_PROFILE_10DD in .env}"
 
+      report_profile=stock-analysis-qa
+      if [ "$$report_profile" = "$$HERMES_PROFILE_5DD" ] || [ "$$report_profile" = "$$HERMES_PROFILE_10DD" ]; then
+        echo "$$report_profile is reserved for stock report Q&A. Set distinct horizon profiles in .env." >&2
+        exit 1
+      fi
+
       (
         # Serialize profile creation on the shared data volume.
         exec 9</opt/data
         flock -x 9
 
-        for profile in "$$HERMES_PROFILE_5DD" "$$HERMES_PROFILE_10DD"; do
+        for profile in "$$HERMES_PROFILE_5DD" "$$HERMES_PROFILE_10DD" "$$report_profile"; do
           if hermes profile show -- "$$profile" >/dev/null 2>&1; then
             echo "Hermes profile already exists: $$profile"
           else
@@ -78,6 +90,16 @@ configs:
             hermes profile create --clone-from default --no-alias -- "$$profile"
           fi
         done
+
+        source_soul=/stock-analysis-source/agentSoul.md
+        profile_dir="/opt/data/profiles/$$report_profile"
+        if ! cmp -s "$$source_soul" "$$profile_dir/SOUL.md"; then
+          staged_soul=$$(mktemp "$$profile_dir/.SOUL.md.XXXXXX")
+          trap 'rm -f -- "$$staged_soul"' EXIT
+          install -m 0644 -- "$$source_soul" "$$staged_soul"
+          mv -fT -- "$$staged_soul" "$$profile_dir/SOUL.md"
+          echo "Synced SOUL.md for $$report_profile"
+        fi
       )
 
       exec hermes gateway run

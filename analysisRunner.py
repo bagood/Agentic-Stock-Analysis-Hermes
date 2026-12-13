@@ -3,6 +3,7 @@
 import os
 import sys
 import json
+import shutil
 import subprocess
 from collections.abc import Collection
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -127,6 +128,26 @@ def run_horizon(
     return completed
 
 
+def reset_output_directories(*directories: Path) -> None:
+    """Empty the report directories and create any that are missing."""
+    resolved_dirs = set()
+    for directory in directories:
+        resolved = directory.resolve()
+        if directory.is_symlink() or PROJECT_ROOT.is_relative_to(resolved):
+            raise ValueError(f"Refusing to clear report directory: {directory}")
+        if resolved.exists() and not resolved.is_dir():
+            raise NotADirectoryError(f"Report directory is not a directory: {directory}")
+        resolved_dirs.add(resolved)
+
+    for directory in sorted(resolved_dirs, key=lambda path: len(path.parts)):
+        directory.mkdir(parents=True, exist_ok=True)
+        for child in directory.iterdir():
+            if not child.is_symlink() and child.is_dir():
+                shutil.rmtree(child)
+            else:
+                child.unlink()
+
+
 def main() -> None:
     """
     Select tickers once and run the two forecast horizons in parallel.
@@ -137,19 +158,18 @@ def main() -> None:
     Returns:
         None: Reports are written to the configured output directories.
     """
-    UPSIDE_ANALYSIS_OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
-    ENTRY_STRATEGY_OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+    reset_output_directories(UPSIDE_ANALYSIS_OUTPUT_DIR, ENTRY_STRATEGY_OUTPUT_DIR)
     run_date = datetime.now().strftime("%Y-%m-%d")
 
-    # raw_json = run_cmd([PYTHON, "-m", "tickerSelection.main", TICKER_COUNT])
-    # selection = json.loads(raw_json)
+    raw_json = run_cmd([PYTHON, "-m", "tickerSelection.main", TICKER_COUNT])
+    selection = json.loads(raw_json)
 
-    selection = {
-        "upside_5dd": ['BBCA'], 
-        "upside_10dd": ['BBCA', 'BMRI'],
-        "entry_5dd": ['BBCA'], 
-        "entry_10dd": ['BBCA']
-    }
+    # selection = {
+    #     "upside_5dd": ['BBCA'], 
+    #     "upside_10dd": ['BBCA', 'BMRI'],
+    #     "entry_5dd": ['BBCA'], 
+    #     "entry_10dd": ['BBCA']
+    # }
 
     with ThreadPoolExecutor(max_workers=len(HORIZON_PROFILES)) as executor:
         futures = {
